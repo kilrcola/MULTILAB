@@ -1,10 +1,10 @@
 {
- "fetched_at_utc": "2026-11-27T04:23:39+00:00",
+ "fetched_at_utc": "2026-12-01T11:07:21+00:00",
  "season": "2627",
  "sources": {
   "results": {
    "ok": true,
-   "matches": 110
+   "matches": 120
   },
   "history": {
    "ok": true,
@@ -23,59 +23,21 @@
    "ok": true,
    "games": 20,
    "priced_by_sportsbet": 20,
-   "api_credits_left": 218
+   "api_credits_left": 496
   }
  },
  "extras": {
-  "games_considered": 20,
-  "stopped": "stopped early: HTTP 429: {\"message\":\"Requests are too frequent\",\"error_code\":\"EXCEEDED_FREQ_LIMIT\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit\"}\n",
-  "markets": {
-   "btts": {
-    "games_tried": 3,
-    "games_with_data": 3,
-    "error": null
-   },
-   "double_chance": {
-    "games_tried": 2,
-    "games_with_data": 2,
-    "error": "HTTP 429: {\"message\":\"Requests are too frequent\",\"error_code\":\"EXCEEDED_FREQ_LIMIT\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit\"}\n"
-   },
-   "draw_no_bet": {
-    "games_tried": 2,
-    "games_with_data": 2,
-    "error": null
-   },
-   "alternate_totals": {
-    "games_tried": 2,
-    "games_with_data": 2,
-    "error": null
-   },
-   "team_totals": {
-    "games_tried": 2,
-    "games_with_data": 0,
-    "error": null
-   },
-   "correct_score": {
-    "games_tried": 2,
-    "games_with_data": 2,
-    "error": null
-   },
-   "alternate_spreads": {
-    "games_tried": 2,
-    "games_with_data": 0,
-    "error": null
-   }
-  }
+  "skipped": "FETCH_EXTRAS is off for this run"
  },
  "name_problems": [],
  "unknown_team_names": [],
  "auto_matched_names": {
-  "Leeds United": "Leeds",
   "Coventry City": "Coventry",
   "Ipswich Town": "Ipswich",
+  "Hull City": "Hull",
+  "Leeds United": "Leeds",
   "Brighton and Hove Albion": "Brighton",
   "Newcastle United": "Newcastle",
-  "Hull City": "Hull",
   "Tottenham Hotspur": "Tottenham"
  },
  "needs_attention": false
