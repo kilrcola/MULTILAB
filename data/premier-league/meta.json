@@ -1,10 +1,10 @@
 {
- "fetched_at_utc": "2026-12-01T11:07:21+00:00",
+ "fetched_at_utc": "2026-12-04T11:09:19+00:00",
  "season": "2627",
  "sources": {
   "results": {
    "ok": true,
-   "matches": 120
+   "matches": 129
   },
   "history": {
    "ok": true,
@@ -23,19 +23,57 @@
    "ok": true,
    "games": 20,
    "priced_by_sportsbet": 20,
-   "api_credits_left": 496
+   "api_credits_left": 392
   }
  },
  "extras": {
-  "skipped": "FETCH_EXTRAS is off for this run"
+  "games_considered": 10,
+  "stopped": null,
+  "markets": {
+   "btts": {
+    "games_tried": 10,
+    "games_with_data": 10,
+    "error": null
+   },
+   "double_chance": {
+    "games_tried": 10,
+    "games_with_data": 10,
+    "error": null
+   },
+   "draw_no_bet": {
+    "games_tried": 10,
+    "games_with_data": 10,
+    "error": null
+   },
+   "alternate_totals": {
+    "games_tried": 10,
+    "games_with_data": 10,
+    "error": null
+   },
+   "team_totals": {
+    "games_tried": 10,
+    "games_with_data": 0,
+    "error": null
+   },
+   "correct_score": {
+    "games_tried": 10,
+    "games_with_data": 10,
+    "error": null
+   },
+   "alternate_spreads": {
+    "games_tried": 10,
+    "games_with_data": 0,
+    "error": null
+   }
+  }
  },
  "name_problems": [],
  "unknown_team_names": [],
  "auto_matched_names": {
-  "Coventry City": "Coventry",
-  "Ipswich Town": "Ipswich",
   "Hull City": "Hull",
+  "Coventry City": "Coventry",
   "Leeds United": "Leeds",
+  "Ipswich Town": "Ipswich",
   "Brighton and Hove Albion": "Brighton",
   "Newcastle United": "Newcastle",
   "Tottenham Hotspur": "Tottenham"

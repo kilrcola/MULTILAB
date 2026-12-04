@@ -10,54 +10,502 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 1.69,
-     "home": 4.7,
-     "draw": 4.1
+     "away": 1.75,
+     "home": 4.8,
+     "draw": 3.7
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 1.65,
-     "home": 4.5,
-     "draw": 3.8
+     "away": 1.73,
+     "home": 4.25,
+     "draw": 3.65
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.66
+      "price": 1.76
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.16
+      "price": 2.02
      }
     ]
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 1.63,
-     "home": 4.6,
-     "draw": 3.85
+     "away": 1.77,
+     "home": 4.3,
+     "draw": 3.5
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.65
+      "price": 1.83
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.15
+      "price": 1.93
      }
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.72
+      },
+      {
+       "name": "No",
+       "price": 2.0
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "AS Roma or Draw",
+       "price": 1.14
+      },
+      {
+       "name": "Bologna or Draw",
+       "price": 2.0
+      },
+      {
+       "name": "AS Roma or Bologna",
+       "price": 1.25
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "AS Roma",
+       "price": 1.26
+      },
+      {
+       "name": "Bologna",
+       "price": 3.3
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:11Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.03,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.23,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 1.79,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 3.14,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 5.5,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 10.0,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 21.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 81.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 12.0,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 3.92,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.94,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.33,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 1.13,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.03,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:11Z",
+     "outcomes": [
+      {
+       "name": "Bologna:1|AS Roma:0",
+       "price": 12.0
+      },
+      {
+       "name": "Bologna:2|AS Roma:0",
+       "price": 21.0
+      },
+      {
+       "name": "Bologna:2|AS Roma:1",
+       "price": 13.0
+      },
+      {
+       "name": "Bologna:3|AS Roma:0",
+       "price": 56.0
+      },
+      {
+       "name": "Bologna:3|AS Roma:1",
+       "price": 36.0
+      },
+      {
+       "name": "Bologna:3|AS Roma:2",
+       "price": 26.0
+      },
+      {
+       "name": "Bologna:4|AS Roma:0",
+       "price": 176.0
+      },
+      {
+       "name": "Bologna:4|AS Roma:1",
+       "price": 101.0
+      },
+      {
+       "name": "Bologna:4|AS Roma:2",
+       "price": 101.0
+      },
+      {
+       "name": "Bologna:4|AS Roma:3",
+       "price": 151.0
+      },
+      {
+       "name": "Bologna:5|AS Roma:0",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:5|AS Roma:1",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:5|AS Roma:2",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:5|AS Roma:3",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:5|AS Roma:4",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:6|AS Roma:0",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:6|AS Roma:1",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:6|AS Roma:2",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:6|AS Roma:3",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:6|AS Roma:4",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:6|AS Roma:5",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:7|AS Roma:0",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:7|AS Roma:1",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:7|AS Roma:2",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:7|AS Roma:3",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:7|AS Roma:4",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:8|AS Roma:0",
+       "price": 401.0
+      },
+      {
+       "name": "Bologna:8|AS Roma:1",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:8|AS Roma:2",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:8|AS Roma:3",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:9|AS Roma:0",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:9|AS Roma:1",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:9|AS Roma:2",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:10|AS Roma:0",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:10|AS Roma:1",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:11|AS Roma:0",
+       "price": 376.0
+      },
+      {
+       "name": "Bologna:0|AS Roma:0",
+       "price": 11.0
+      },
+      {
+       "name": "Bologna:1|AS Roma:1",
+       "price": 6.5
+      },
+      {
+       "name": "Bologna:2|AS Roma:2",
+       "price": 12.0
+      },
+      {
+       "name": "Bologna:3|AS Roma:3",
+       "price": 46.0
+      },
+      {
+       "name": "Bologna:4|AS Roma:4",
+       "price": 226.0
+      },
+      {
+       "name": "Bologna:5|AS Roma:5",
+       "price": 376.0
+      },
+      {
+       "name": "AS Roma:1|Bologna:0",
+       "price": 7.0
+      },
+      {
+       "name": "AS Roma:2|Bologna:0",
+       "price": 8.0
+      },
+      {
+       "name": "AS Roma:2|Bologna:1",
+       "price": 7.5
+      },
+      {
+       "name": "AS Roma:3|Bologna:0",
+       "price": 13.0
+      },
+      {
+       "name": "AS Roma:3|Bologna:1",
+       "price": 13.0
+      },
+      {
+       "name": "AS Roma:3|Bologna:2",
+       "price": 17.0
+      },
+      {
+       "name": "AS Roma:4|Bologna:0",
+       "price": 23.0
+      },
+      {
+       "name": "AS Roma:4|Bologna:1",
+       "price": 23.0
+      },
+      {
+       "name": "AS Roma:4|Bologna:2",
+       "price": 46.0
+      },
+      {
+       "name": "AS Roma:4|Bologna:3",
+       "price": 101.0
+      },
+      {
+       "name": "AS Roma:5|Bologna:0",
+       "price": 61.0
+      },
+      {
+       "name": "AS Roma:5|Bologna:1",
+       "price": 61.0
+      },
+      {
+       "name": "AS Roma:5|Bologna:2",
+       "price": 101.0
+      },
+      {
+       "name": "AS Roma:5|Bologna:3",
+       "price": 276.0
+      },
+      {
+       "name": "AS Roma:5|Bologna:4",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:6|Bologna:0",
+       "price": 201.0
+      },
+      {
+       "name": "AS Roma:6|Bologna:1",
+       "price": 201.0
+      },
+      {
+       "name": "AS Roma:6|Bologna:2",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:6|Bologna:3",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:6|Bologna:4",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:6|Bologna:5",
+       "price": 376.0
+      },
+      {
+       "name": "AS Roma:7|Bologna:0",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:7|Bologna:1",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:7|Bologna:2",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:7|Bologna:3",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:7|Bologna:4",
+       "price": 376.0
+      },
+      {
+       "name": "AS Roma:8|Bologna:0",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:8|Bologna:1",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:8|Bologna:2",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:8|Bologna:3",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:9|Bologna:0",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:9|Bologna:1",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:9|Bologna:2",
+       "price": 401.0
+      },
+      {
+       "name": "AS Roma:10|Bologna:0",
+       "price": 376.0
+      },
+      {
+       "name": "AS Roma:10|Bologna:1",
+       "price": 376.0
+      },
+      {
+       "name": "AS Roma:11|Bologna:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "a57d8cacc423d2a63545b240790dcdba",
@@ -70,37 +518,17 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 1.42,
-     "home": 7.0,
-     "draw": 4.9
+     "away": 1.39,
+     "home": 7.5,
+     "draw": 4.8
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 1.42,
-     "home": 6.4,
-     "draw": 4.4
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.23
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.63
-     }
-    ]
-   },
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "away": 1.38,
-     "home": 6.75,
+     "away": 1.4,
+     "home": 6.5,
      "draw": 4.6
     },
     "totals": [
@@ -112,12 +540,480 @@
      {
       "side": "under",
       "line": 3.5,
-      "price": 1.63
+      "price": 1.64
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 1.38,
+     "home": 7.0,
+     "draw": 4.6
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.25
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.6
      }
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.62
+      },
+      {
+       "name": "No",
+       "price": 2.2
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Como or Draw",
+       "price": 1.07
+      },
+      {
+       "name": "Monza or Draw",
+       "price": 2.88
+      },
+      {
+       "name": "Como or Monza",
+       "price": 1.14
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Como",
+       "price": 1.11
+      },
+      {
+       "name": "Monza",
+       "price": 5.5
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:48Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.01,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.13,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 2.24,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 1.46,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 4.0,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 6.5,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 12.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 34.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 20.5,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 5.4,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.6,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 2.58,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.22,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.08,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.02,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:48Z",
+     "outcomes": [
+      {
+       "name": "Monza:1|Como:0",
+       "price": 19.0
+      },
+      {
+       "name": "Monza:2|Como:0",
+       "price": 36.0
+      },
+      {
+       "name": "Monza:2|Como:1",
+       "price": 15.0
+      },
+      {
+       "name": "Monza:3|Como:0",
+       "price": 101.0
+      },
+      {
+       "name": "Monza:3|Como:1",
+       "price": 51.0
+      },
+      {
+       "name": "Monza:3|Como:2",
+       "price": 36.0
+      },
+      {
+       "name": "Monza:4|Como:0",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:4|Como:1",
+       "price": 226.0
+      },
+      {
+       "name": "Monza:4|Como:2",
+       "price": 126.0
+      },
+      {
+       "name": "Monza:4|Como:3",
+       "price": 151.0
+      },
+      {
+       "name": "Monza:5|Como:0",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:5|Como:1",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:5|Como:2",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:5|Como:3",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:5|Como:4",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:6|Como:0",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:6|Como:1",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:6|Como:2",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:6|Como:3",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:6|Como:4",
+       "price": 401.0
+      },
+      {
+       "name": "Monza:6|Como:5",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:7|Como:0",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:7|Como:1",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:7|Como:2",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:7|Como:3",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:7|Como:4",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:8|Como:0",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:8|Como:1",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:8|Como:2",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:8|Como:3",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:9|Como:0",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:9|Como:1",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:9|Como:2",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:10|Como:0",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:10|Como:1",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:11|Como:0",
+       "price": 376.0
+      },
+      {
+       "name": "Monza:0|Como:0",
+       "price": 17.0
+      },
+      {
+       "name": "Monza:1|Como:1",
+       "price": 8.5
+      },
+      {
+       "name": "Monza:2|Como:2",
+       "price": 13.0
+      },
+      {
+       "name": "Monza:3|Como:3",
+       "price": 41.0
+      },
+      {
+       "name": "Monza:4|Como:4",
+       "price": 226.0
+      },
+      {
+       "name": "Monza:5|Como:5",
+       "price": 401.0
+      },
+      {
+       "name": "Como:1|Monza:0",
+       "price": 8.5
+      },
+      {
+       "name": "Como:2|Monza:0",
+       "price": 7.5
+      },
+      {
+       "name": "Como:2|Monza:1",
+       "price": 7.5
+      },
+      {
+       "name": "Como:3|Monza:0",
+       "price": 10.0
+      },
+      {
+       "name": "Como:3|Monza:1",
+       "price": 9.5
+      },
+      {
+       "name": "Como:3|Monza:2",
+       "price": 15.0
+      },
+      {
+       "name": "Como:4|Monza:0",
+       "price": 14.0
+      },
+      {
+       "name": "Como:4|Monza:1",
+       "price": 14.0
+      },
+      {
+       "name": "Como:4|Monza:2",
+       "price": 26.0
+      },
+      {
+       "name": "Como:4|Monza:3",
+       "price": 61.0
+      },
+      {
+       "name": "Como:5|Monza:0",
+       "price": 26.0
+      },
+      {
+       "name": "Como:5|Monza:1",
+       "price": 26.0
+      },
+      {
+       "name": "Como:5|Monza:2",
+       "price": 56.0
+      },
+      {
+       "name": "Como:5|Monza:3",
+       "price": 126.0
+      },
+      {
+       "name": "Como:5|Monza:4",
+       "price": 376.0
+      },
+      {
+       "name": "Como:6|Monza:0",
+       "price": 56.0
+      },
+      {
+       "name": "Como:6|Monza:1",
+       "price": 71.0
+      },
+      {
+       "name": "Como:6|Monza:2",
+       "price": 101.0
+      },
+      {
+       "name": "Como:6|Monza:3",
+       "price": 376.0
+      },
+      {
+       "name": "Como:6|Monza:4",
+       "price": 401.0
+      },
+      {
+       "name": "Como:6|Monza:5",
+       "price": 376.0
+      },
+      {
+       "name": "Como:7|Monza:0",
+       "price": 151.0
+      },
+      {
+       "name": "Como:7|Monza:1",
+       "price": 151.0
+      },
+      {
+       "name": "Como:7|Monza:2",
+       "price": 401.0
+      },
+      {
+       "name": "Como:7|Monza:3",
+       "price": 401.0
+      },
+      {
+       "name": "Como:7|Monza:4",
+       "price": 401.0
+      },
+      {
+       "name": "Como:8|Monza:0",
+       "price": 401.0
+      },
+      {
+       "name": "Como:8|Monza:1",
+       "price": 401.0
+      },
+      {
+       "name": "Como:8|Monza:2",
+       "price": 401.0
+      },
+      {
+       "name": "Como:8|Monza:3",
+       "price": 401.0
+      },
+      {
+       "name": "Como:9|Monza:0",
+       "price": 401.0
+      },
+      {
+       "name": "Como:9|Monza:1",
+       "price": 401.0
+      },
+      {
+       "name": "Como:9|Monza:2",
+       "price": 401.0
+      },
+      {
+       "name": "Como:10|Monza:0",
+       "price": 376.0
+      },
+      {
+       "name": "Como:10|Monza:1",
+       "price": 401.0
+      },
+      {
+       "name": "Como:11|Monza:0",
+       "price": 401.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "11e1b8546651036ec5c70eb8e91bb622",
@@ -130,27 +1026,27 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 5.4,
-     "away": 1.44,
+     "home": 5.0,
+     "away": 1.48,
      "draw": 4.75
     },
     "totals": [
      {
       "side": "over",
       "line": 3.5,
-      "price": 1.67
+      "price": 1.65
      },
      {
       "side": "under",
       "line": 3.5,
-      "price": 2.16
+      "price": 2.18
      }
     ]
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 4.85,
+     "home": 5.0,
      "away": 1.48,
      "draw": 4.85
     },
@@ -158,26 +1054,464 @@
      {
       "side": "over",
       "line": 3.5,
-      "price": 1.63
+      "price": 1.65
      },
      {
       "side": "under",
       "line": 3.5,
-      "price": 2.2
+      "price": 2.15
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 5.25,
-     "away": 1.49,
+     "home": 5.6,
+     "away": 1.47,
      "draw": 5.3
     },
     "totals": []
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.33
+      },
+      {
+       "name": "No",
+       "price": 3.1
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Frosinone or Draw",
+       "price": 2.63
+      },
+      {
+       "name": "Inter Milan or Draw",
+       "price": 1.12
+      },
+      {
+       "name": "Frosinone or Inter Milan",
+       "price": 1.12
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Frosinone",
+       "price": 4.5
+      },
+      {
+       "name": "Inter Milan",
+       "price": 1.16
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:09:00Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.05,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 1.61,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 1.22,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 2.44,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 4.0,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 6.5,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 10.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 8.5,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 2.23,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 4.0,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.51,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.22,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.08,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.03,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:09:00Z",
+     "outcomes": [
+      {
+       "name": "Frosinone:1|Inter Milan:0",
+       "price": 23.0
+      },
+      {
+       "name": "Frosinone:2|Inter Milan:0",
+       "price": 36.0
+      },
+      {
+       "name": "Frosinone:2|Inter Milan:1",
+       "price": 15.0
+      },
+      {
+       "name": "Frosinone:3|Inter Milan:0",
+       "price": 76.0
+      },
+      {
+       "name": "Frosinone:3|Inter Milan:1",
+       "price": 26.0
+      },
+      {
+       "name": "Frosinone:3|Inter Milan:2",
+       "price": 21.0
+      },
+      {
+       "name": "Frosinone:4|Inter Milan:0",
+       "price": 201.0
+      },
+      {
+       "name": "Frosinone:4|Inter Milan:1",
+       "price": 76.0
+      },
+      {
+       "name": "Frosinone:4|Inter Milan:2",
+       "price": 56.0
+      },
+      {
+       "name": "Frosinone:4|Inter Milan:3",
+       "price": 61.0
+      },
+      {
+       "name": "Frosinone:5|Inter Milan:0",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:5|Inter Milan:1",
+       "price": 226.0
+      },
+      {
+       "name": "Frosinone:5|Inter Milan:2",
+       "price": 176.0
+      },
+      {
+       "name": "Frosinone:5|Inter Milan:3",
+       "price": 201.0
+      },
+      {
+       "name": "Frosinone:5|Inter Milan:4",
+       "price": 226.0
+      },
+      {
+       "name": "Frosinone:6|Inter Milan:0",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:6|Inter Milan:1",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:6|Inter Milan:2",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:6|Inter Milan:3",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:6|Inter Milan:4",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:6|Inter Milan:5",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:7|Inter Milan:0",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:7|Inter Milan:1",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:7|Inter Milan:2",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:7|Inter Milan:3",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:7|Inter Milan:4",
+       "price": 401.0
+      },
+      {
+       "name": "Frosinone:8|Inter Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:8|Inter Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:8|Inter Milan:2",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:8|Inter Milan:3",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:9|Inter Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:9|Inter Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:9|Inter Milan:2",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:10|Inter Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:10|Inter Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:11|Inter Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Frosinone:0|Inter Milan:0",
+       "price": 34.0
+      },
+      {
+       "name": "Frosinone:1|Inter Milan:1",
+       "price": 11.0
+      },
+      {
+       "name": "Frosinone:2|Inter Milan:2",
+       "price": 12.0
+      },
+      {
+       "name": "Frosinone:3|Inter Milan:3",
+       "price": 20.0
+      },
+      {
+       "name": "Frosinone:4|Inter Milan:4",
+       "price": 71.0
+      },
+      {
+       "name": "Frosinone:5|Inter Milan:5",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:1|Frosinone:0",
+       "price": 14.0
+      },
+      {
+       "name": "Inter Milan:2|Frosinone:0",
+       "price": 11.0
+      },
+      {
+       "name": "Inter Milan:2|Frosinone:1",
+       "price": 8.5
+      },
+      {
+       "name": "Inter Milan:3|Frosinone:0",
+       "price": 12.0
+      },
+      {
+       "name": "Inter Milan:3|Frosinone:1",
+       "price": 9.5
+      },
+      {
+       "name": "Inter Milan:3|Frosinone:2",
+       "price": 13.0
+      },
+      {
+       "name": "Inter Milan:4|Frosinone:0",
+       "price": 15.0
+      },
+      {
+       "name": "Inter Milan:4|Frosinone:1",
+       "price": 13.0
+      },
+      {
+       "name": "Inter Milan:4|Frosinone:2",
+       "price": 15.0
+      },
+      {
+       "name": "Inter Milan:4|Frosinone:3",
+       "price": 34.0
+      },
+      {
+       "name": "Inter Milan:5|Frosinone:0",
+       "price": 26.0
+      },
+      {
+       "name": "Inter Milan:5|Frosinone:1",
+       "price": 21.0
+      },
+      {
+       "name": "Inter Milan:5|Frosinone:2",
+       "price": 31.0
+      },
+      {
+       "name": "Inter Milan:5|Frosinone:3",
+       "price": 61.0
+      },
+      {
+       "name": "Inter Milan:5|Frosinone:4",
+       "price": 126.0
+      },
+      {
+       "name": "Inter Milan:6|Frosinone:0",
+       "price": 61.0
+      },
+      {
+       "name": "Inter Milan:6|Frosinone:1",
+       "price": 46.0
+      },
+      {
+       "name": "Inter Milan:6|Frosinone:2",
+       "price": 61.0
+      },
+      {
+       "name": "Inter Milan:6|Frosinone:3",
+       "price": 101.0
+      },
+      {
+       "name": "Inter Milan:6|Frosinone:4",
+       "price": 251.0
+      },
+      {
+       "name": "Inter Milan:6|Frosinone:5",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:7|Frosinone:0",
+       "price": 101.0
+      },
+      {
+       "name": "Inter Milan:7|Frosinone:1",
+       "price": 101.0
+      },
+      {
+       "name": "Inter Milan:7|Frosinone:2",
+       "price": 101.0
+      },
+      {
+       "name": "Inter Milan:7|Frosinone:3",
+       "price": 251.0
+      },
+      {
+       "name": "Inter Milan:7|Frosinone:4",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:8|Frosinone:0",
+       "price": 301.0
+      },
+      {
+       "name": "Inter Milan:8|Frosinone:1",
+       "price": 251.0
+      },
+      {
+       "name": "Inter Milan:8|Frosinone:2",
+       "price": 301.0
+      },
+      {
+       "name": "Inter Milan:8|Frosinone:3",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:9|Frosinone:0",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:9|Frosinone:1",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:9|Frosinone:2",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:10|Frosinone:0",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:10|Frosinone:1",
+       "price": 401.0
+      },
+      {
+       "name": "Inter Milan:11|Frosinone:0",
+       "price": 401.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -190,29 +1524,29 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 9.0,
-     "home": 1.31,
-     "draw": 5.5
+     "away": 8.75,
+     "home": 1.33,
+     "draw": 5.4
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 8.0,
-     "home": 1.33,
+     "away": 8.5,
+     "home": 1.32,
      "draw": 4.9
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.57
+      "price": 1.56
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.33
+      "price": 2.35
      }
     ]
    },
@@ -227,17 +1561,465 @@
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.58
+      "price": 1.55
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.3
+      "price": 2.35
      }
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.83
+      },
+      {
+       "name": "No",
+       "price": 1.91
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Lecce or Draw",
+       "price": 3.25
+      },
+      {
+       "name": "Napoli or Draw",
+       "price": 1.06
+      },
+      {
+       "name": "Lecce or Napoli",
+       "price": 1.12
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Lecce",
+       "price": 6.0
+      },
+      {
+       "name": "Napoli",
+       "price": 1.08
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:46Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.01,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.14,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 2.4,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 1.53,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 4.25,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 7.75,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 12.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 41.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 17.5,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 5.2,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.53,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 2.4,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.2,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.06,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.02,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:46Z",
+     "outcomes": [
+      {
+       "name": "Napoli:1|Lecce:0",
+       "price": 8.0
+      },
+      {
+       "name": "Napoli:2|Lecce:0",
+       "price": 6.5
+      },
+      {
+       "name": "Napoli:2|Lecce:1",
+       "price": 8.0
+      },
+      {
+       "name": "Napoli:3|Lecce:0",
+       "price": 8.5
+      },
+      {
+       "name": "Napoli:3|Lecce:1",
+       "price": 10.0
+      },
+      {
+       "name": "Napoli:3|Lecce:2",
+       "price": 18.0
+      },
+      {
+       "name": "Napoli:4|Lecce:0",
+       "price": 12.0
+      },
+      {
+       "name": "Napoli:4|Lecce:1",
+       "price": 14.0
+      },
+      {
+       "name": "Napoli:4|Lecce:2",
+       "price": 31.0
+      },
+      {
+       "name": "Napoli:4|Lecce:3",
+       "price": 91.0
+      },
+      {
+       "name": "Napoli:5|Lecce:0",
+       "price": 21.0
+      },
+      {
+       "name": "Napoli:5|Lecce:1",
+       "price": 26.0
+      },
+      {
+       "name": "Napoli:5|Lecce:2",
+       "price": 67.0
+      },
+      {
+       "name": "Napoli:5|Lecce:3",
+       "price": 201.0
+      },
+      {
+       "name": "Napoli:5|Lecce:4",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:6|Lecce:0",
+       "price": 56.0
+      },
+      {
+       "name": "Napoli:6|Lecce:1",
+       "price": 67.0
+      },
+      {
+       "name": "Napoli:6|Lecce:2",
+       "price": 126.0
+      },
+      {
+       "name": "Napoli:6|Lecce:3",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:6|Lecce:4",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:6|Lecce:5",
+       "price": 376.0
+      },
+      {
+       "name": "Napoli:7|Lecce:0",
+       "price": 101.0
+      },
+      {
+       "name": "Napoli:7|Lecce:1",
+       "price": 151.0
+      },
+      {
+       "name": "Napoli:7|Lecce:2",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:7|Lecce:3",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:7|Lecce:4",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:8|Lecce:0",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:8|Lecce:1",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:8|Lecce:2",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:8|Lecce:3",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:9|Lecce:0",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:9|Lecce:1",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:9|Lecce:2",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:10|Lecce:0",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:10|Lecce:1",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:11|Lecce:0",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:0|Lecce:0",
+       "price": 15.0
+      },
+      {
+       "name": "Napoli:1|Lecce:1",
+       "price": 9.5
+      },
+      {
+       "name": "Napoli:2|Lecce:2",
+       "price": 15.0
+      },
+      {
+       "name": "Napoli:3|Lecce:3",
+       "price": 61.0
+      },
+      {
+       "name": "Napoli:4|Lecce:4",
+       "price": 401.0
+      },
+      {
+       "name": "Napoli:5|Lecce:5",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:1|Napoli:0",
+       "price": 18.0
+      },
+      {
+       "name": "Lecce:2|Napoli:0",
+       "price": 41.0
+      },
+      {
+       "name": "Lecce:2|Napoli:1",
+       "price": 18.0
+      },
+      {
+       "name": "Lecce:3|Napoli:0",
+       "price": 126.0
+      },
+      {
+       "name": "Lecce:3|Napoli:1",
+       "price": 61.0
+      },
+      {
+       "name": "Lecce:3|Napoli:2",
+       "price": 51.0
+      },
+      {
+       "name": "Lecce:4|Napoli:0",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:4|Napoli:1",
+       "price": 276.0
+      },
+      {
+       "name": "Lecce:4|Napoli:2",
+       "price": 226.0
+      },
+      {
+       "name": "Lecce:4|Napoli:3",
+       "price": 226.0
+      },
+      {
+       "name": "Lecce:5|Napoli:0",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:5|Napoli:1",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:5|Napoli:2",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:5|Napoli:3",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:5|Napoli:4",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:6|Napoli:0",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:6|Napoli:1",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:6|Napoli:2",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:6|Napoli:3",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:6|Napoli:4",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:6|Napoli:5",
+       "price": 401.0
+      },
+      {
+       "name": "Lecce:7|Napoli:0",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:7|Napoli:1",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:7|Napoli:2",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:7|Napoli:3",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:7|Napoli:4",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:8|Napoli:0",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:8|Napoli:1",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:8|Napoli:2",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:8|Napoli:3",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:9|Napoli:0",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:9|Napoli:1",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:9|Napoli:2",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:10|Napoli:0",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:10|Napoli:1",
+       "price": 376.0
+      },
+      {
+       "name": "Lecce:11|Napoli:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "388c70bbc3bc49af4a2245b4caebd730",
@@ -251,37 +2033,37 @@
     "title": "SportsBet",
     "h2h": {
      "home": 2.25,
-     "away": 3.4,
-     "draw": 3.2
+     "away": 3.5,
+     "draw": 3.05
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 2.2,
-     "away": 3.2,
+     "home": 2.18,
+     "away": 3.25,
      "draw": 3.1
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 2.2
+      "price": 2.23
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 1.65
+      "price": 1.63
      }
     ]
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 2.15,
-     "away": 3.35,
-     "draw": 3.1
+     "home": 2.2,
+     "away": 3.3,
+     "draw": 3.0
     },
     "totals": [
      {
@@ -297,7 +2079,455 @@
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.83
+      },
+      {
+       "name": "No",
+       "price": 1.91
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Genoa or Draw",
+       "price": 1.25
+      },
+      {
+       "name": "Torino or Draw",
+       "price": 1.57
+      },
+      {
+       "name": "Genoa or Torino",
+       "price": 1.33
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Genoa",
+       "price": 1.52
+      },
+      {
+       "name": "Torino",
+       "price": 2.35
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:07:44Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.05,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.37,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 4.25,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 2.25,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 8.5,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 13.0,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 67.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 101.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 8.6,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 2.95,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.2,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 1.6,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.05,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.01,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:07:44Z",
+     "outcomes": [
+      {
+       "name": "Genoa:1|Torino:0",
+       "price": 6.5
+      },
+      {
+       "name": "Genoa:2|Torino:0",
+       "price": 10.0
+      },
+      {
+       "name": "Genoa:2|Torino:1",
+       "price": 8.0
+      },
+      {
+       "name": "Genoa:3|Torino:0",
+       "price": 18.0
+      },
+      {
+       "name": "Genoa:3|Torino:1",
+       "price": 17.0
+      },
+      {
+       "name": "Genoa:3|Torino:2",
+       "price": 23.0
+      },
+      {
+       "name": "Genoa:4|Torino:0",
+       "price": 56.0
+      },
+      {
+       "name": "Genoa:4|Torino:1",
+       "price": 46.0
+      },
+      {
+       "name": "Genoa:4|Torino:2",
+       "price": 81.0
+      },
+      {
+       "name": "Genoa:4|Torino:3",
+       "price": 151.0
+      },
+      {
+       "name": "Genoa:5|Torino:0",
+       "price": 151.0
+      },
+      {
+       "name": "Genoa:5|Torino:1",
+       "price": 151.0
+      },
+      {
+       "name": "Genoa:5|Torino:2",
+       "price": 326.0
+      },
+      {
+       "name": "Genoa:5|Torino:3",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:5|Torino:4",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:6|Torino:0",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:6|Torino:1",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:6|Torino:2",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:6|Torino:3",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:6|Torino:4",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:6|Torino:5",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:7|Torino:0",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:7|Torino:1",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:7|Torino:2",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:7|Torino:3",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:7|Torino:4",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:8|Torino:0",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:8|Torino:1",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:8|Torino:2",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:8|Torino:3",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:9|Torino:0",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:9|Torino:1",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:9|Torino:2",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:10|Torino:0",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:10|Torino:1",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:11|Torino:0",
+       "price": 376.0
+      },
+      {
+       "name": "Genoa:0|Torino:0",
+       "price": 8.5
+      },
+      {
+       "name": "Genoa:1|Torino:1",
+       "price": 5.5
+      },
+      {
+       "name": "Genoa:2|Torino:2",
+       "price": 13.0
+      },
+      {
+       "name": "Genoa:3|Torino:3",
+       "price": 61.0
+      },
+      {
+       "name": "Genoa:4|Torino:4",
+       "price": 401.0
+      },
+      {
+       "name": "Genoa:5|Torino:5",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:1|Genoa:0",
+       "price": 8.0
+      },
+      {
+       "name": "Torino:2|Genoa:0",
+       "price": 15.0
+      },
+      {
+       "name": "Torino:2|Genoa:1",
+       "price": 11.0
+      },
+      {
+       "name": "Torino:3|Genoa:0",
+       "price": 41.0
+      },
+      {
+       "name": "Torino:3|Genoa:1",
+       "price": 26.0
+      },
+      {
+       "name": "Torino:3|Genoa:2",
+       "price": 31.0
+      },
+      {
+       "name": "Torino:4|Genoa:0",
+       "price": 101.0
+      },
+      {
+       "name": "Torino:4|Genoa:1",
+       "price": 91.0
+      },
+      {
+       "name": "Torino:4|Genoa:2",
+       "price": 101.0
+      },
+      {
+       "name": "Torino:4|Genoa:3",
+       "price": 251.0
+      },
+      {
+       "name": "Torino:5|Genoa:0",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:5|Genoa:1",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:5|Genoa:2",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:5|Genoa:3",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:5|Genoa:4",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:6|Genoa:0",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:6|Genoa:1",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:6|Genoa:2",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:6|Genoa:3",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:6|Genoa:4",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:6|Genoa:5",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:7|Genoa:0",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:7|Genoa:1",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:7|Genoa:2",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:7|Genoa:3",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:7|Genoa:4",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:8|Genoa:0",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:8|Genoa:1",
+       "price": 401.0
+      },
+      {
+       "name": "Torino:8|Genoa:2",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:8|Genoa:3",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:9|Genoa:0",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:9|Genoa:1",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:9|Genoa:2",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:10|Genoa:0",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:10|Genoa:1",
+       "price": 376.0
+      },
+      {
+       "name": "Torino:11|Genoa:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "7b643abf36a551631acaae1f1a8e01f6",
@@ -310,7 +2540,7 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 3.35,
+     "away": 3.4,
      "home": 2.0,
      "draw": 3.9
     },
@@ -319,28 +2549,28 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 3.35,
-     "home": 1.93,
-     "draw": 3.65
+     "away": 3.4,
+     "home": 1.91,
+     "draw": 3.7
     },
     "totals": [
      {
       "side": "over",
       "line": 3.5,
-      "price": 2.35
+      "price": 2.28
      },
      {
       "side": "under",
       "line": 3.5,
-      "price": 1.56
+      "price": 1.61
      }
     ]
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 3.2,
-     "home": 1.98,
+     "away": 3.3,
+     "home": 1.95,
      "draw": 3.7
     },
     "totals": [
@@ -357,7 +2587,455 @@
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.4
+      },
+      {
+       "name": "No",
+       "price": 2.75
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Atalanta BC or Draw",
+       "price": 1.72
+      },
+      {
+       "name": "Lazio or Draw",
+       "price": 1.3
+      },
+      {
+       "name": "Atalanta BC or Lazio",
+       "price": 1.22
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Atalanta BC",
+       "price": 2.45
+      },
+      {
+       "name": "Lazio",
+       "price": 1.5
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:48Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.01,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.13,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 2.2,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 1.45,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 3.8,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 6.5,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 11.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 34.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 19.0,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 5.4,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.62,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 2.64,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.25,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.08,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.02,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:48Z",
+     "outcomes": [
+      {
+       "name": "Lazio:1|Atalanta BC:0",
+       "price": 11.0
+      },
+      {
+       "name": "Lazio:2|Atalanta BC:0",
+       "price": 11.0
+      },
+      {
+       "name": "Lazio:2|Atalanta BC:1",
+       "price": 8.0
+      },
+      {
+       "name": "Lazio:3|Atalanta BC:0",
+       "price": 15.0
+      },
+      {
+       "name": "Lazio:3|Atalanta BC:1",
+       "price": 12.0
+      },
+      {
+       "name": "Lazio:3|Atalanta BC:2",
+       "price": 14.0
+      },
+      {
+       "name": "Lazio:4|Atalanta BC:0",
+       "price": 31.0
+      },
+      {
+       "name": "Lazio:4|Atalanta BC:1",
+       "price": 21.0
+      },
+      {
+       "name": "Lazio:4|Atalanta BC:2",
+       "price": 26.0
+      },
+      {
+       "name": "Lazio:4|Atalanta BC:3",
+       "price": 56.0
+      },
+      {
+       "name": "Lazio:5|Atalanta BC:0",
+       "price": 81.0
+      },
+      {
+       "name": "Lazio:5|Atalanta BC:1",
+       "price": 56.0
+      },
+      {
+       "name": "Lazio:5|Atalanta BC:2",
+       "price": 76.0
+      },
+      {
+       "name": "Lazio:5|Atalanta BC:3",
+       "price": 126.0
+      },
+      {
+       "name": "Lazio:5|Atalanta BC:4",
+       "price": 301.0
+      },
+      {
+       "name": "Lazio:6|Atalanta BC:0",
+       "price": 176.0
+      },
+      {
+       "name": "Lazio:6|Atalanta BC:1",
+       "price": 126.0
+      },
+      {
+       "name": "Lazio:6|Atalanta BC:2",
+       "price": 176.0
+      },
+      {
+       "name": "Lazio:6|Atalanta BC:3",
+       "price": 376.0
+      },
+      {
+       "name": "Lazio:6|Atalanta BC:4",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:6|Atalanta BC:5",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:7|Atalanta BC:0",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:7|Atalanta BC:1",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:7|Atalanta BC:2",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:7|Atalanta BC:3",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:7|Atalanta BC:4",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:8|Atalanta BC:0",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:8|Atalanta BC:1",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:8|Atalanta BC:2",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:8|Atalanta BC:3",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:9|Atalanta BC:0",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:9|Atalanta BC:1",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:9|Atalanta BC:2",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:10|Atalanta BC:0",
+       "price": 401.0
+      },
+      {
+       "name": "Lazio:10|Atalanta BC:1",
+       "price": 376.0
+      },
+      {
+       "name": "Lazio:11|Atalanta BC:0",
+       "price": 376.0
+      },
+      {
+       "name": "Lazio:0|Atalanta BC:0",
+       "price": 15.0
+      },
+      {
+       "name": "Lazio:1|Atalanta BC:1",
+       "price": 7.5
+      },
+      {
+       "name": "Lazio:2|Atalanta BC:2",
+       "price": 10.0
+      },
+      {
+       "name": "Lazio:3|Atalanta BC:3",
+       "price": 23.0
+      },
+      {
+       "name": "Lazio:4|Atalanta BC:4",
+       "price": 101.0
+      },
+      {
+       "name": "Lazio:5|Atalanta BC:5",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:1|Lazio:0",
+       "price": 13.0
+      },
+      {
+       "name": "Atalanta BC:2|Lazio:0",
+       "price": 18.0
+      },
+      {
+       "name": "Atalanta BC:2|Lazio:1",
+       "price": 10.0
+      },
+      {
+       "name": "Atalanta BC:3|Lazio:0",
+       "price": 34.0
+      },
+      {
+       "name": "Atalanta BC:3|Lazio:1",
+       "price": 18.0
+      },
+      {
+       "name": "Atalanta BC:3|Lazio:2",
+       "price": 17.0
+      },
+      {
+       "name": "Atalanta BC:4|Lazio:0",
+       "price": 81.0
+      },
+      {
+       "name": "Atalanta BC:4|Lazio:1",
+       "price": 46.0
+      },
+      {
+       "name": "Atalanta BC:4|Lazio:2",
+       "price": 51.0
+      },
+      {
+       "name": "Atalanta BC:4|Lazio:3",
+       "price": 61.0
+      },
+      {
+       "name": "Atalanta BC:5|Lazio:0",
+       "price": 301.0
+      },
+      {
+       "name": "Atalanta BC:5|Lazio:1",
+       "price": 151.0
+      },
+      {
+       "name": "Atalanta BC:5|Lazio:2",
+       "price": 151.0
+      },
+      {
+       "name": "Atalanta BC:5|Lazio:3",
+       "price": 201.0
+      },
+      {
+       "name": "Atalanta BC:5|Lazio:4",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:6|Lazio:0",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:6|Lazio:1",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:6|Lazio:2",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:6|Lazio:3",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:6|Lazio:4",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:6|Lazio:5",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:7|Lazio:0",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:7|Lazio:1",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:7|Lazio:2",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:7|Lazio:3",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:7|Lazio:4",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:8|Lazio:0",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:8|Lazio:1",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:8|Lazio:2",
+       "price": 401.0
+      },
+      {
+       "name": "Atalanta BC:8|Lazio:3",
+       "price": 376.0
+      },
+      {
+       "name": "Atalanta BC:9|Lazio:0",
+       "price": 376.0
+      },
+      {
+       "name": "Atalanta BC:9|Lazio:1",
+       "price": 376.0
+      },
+      {
+       "name": "Atalanta BC:9|Lazio:2",
+       "price": 376.0
+      },
+      {
+       "name": "Atalanta BC:10|Lazio:0",
+       "price": 376.0
+      },
+      {
+       "name": "Atalanta BC:10|Lazio:1",
+       "price": 376.0
+      },
+      {
+       "name": "Atalanta BC:11|Lazio:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
@@ -370,9 +3048,9 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 1.43,
-     "away": 7.25,
-     "draw": 4.6
+     "home": 1.42,
+     "away": 7.5,
+     "draw": 4.5
     },
     "totals": []
    },
@@ -381,18 +3059,18 @@
     "h2h": {
      "home": 1.36,
      "away": 7.5,
-     "draw": 4.6
+     "draw": 4.5
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.68
+      "price": 1.7
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.12
+      "price": 2.1
      }
     ]
    },
@@ -407,17 +3085,465 @@
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.75
+      "price": 1.8
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.0
+      "price": 1.95
      }
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 2.0
+      },
+      {
+       "name": "No",
+       "price": 1.72
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Juventus or Draw",
+       "price": 1.07
+      },
+      {
+       "name": "Udinese or Draw",
+       "price": 2.8
+      },
+      {
+       "name": "Juventus or Udinese",
+       "price": 1.17
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Juventus",
+       "price": 1.11
+      },
+      {
+       "name": "Udinese",
+       "price": 5.5
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:09Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.02,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.22,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 3.09,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 1.78,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 5.4,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 10.0,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 21.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 81.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 13.0,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 4.0,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.34,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 1.95,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.13,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.03,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:09Z",
+     "outcomes": [
+      {
+       "name": "Juventus:1|Udinese:0",
+       "price": 6.5
+      },
+      {
+       "name": "Juventus:2|Udinese:0",
+       "price": 6.0
+      },
+      {
+       "name": "Juventus:2|Udinese:1",
+       "price": 7.5
+      },
+      {
+       "name": "Juventus:3|Udinese:0",
+       "price": 9.0
+      },
+      {
+       "name": "Juventus:3|Udinese:1",
+       "price": 11.0
+      },
+      {
+       "name": "Juventus:3|Udinese:2",
+       "price": 21.0
+      },
+      {
+       "name": "Juventus:4|Udinese:0",
+       "price": 15.0
+      },
+      {
+       "name": "Juventus:4|Udinese:1",
+       "price": 17.0
+      },
+      {
+       "name": "Juventus:4|Udinese:2",
+       "price": 46.0
+      },
+      {
+       "name": "Juventus:4|Udinese:3",
+       "price": 101.0
+      },
+      {
+       "name": "Juventus:5|Udinese:0",
+       "price": 31.0
+      },
+      {
+       "name": "Juventus:5|Udinese:1",
+       "price": 41.0
+      },
+      {
+       "name": "Juventus:5|Udinese:2",
+       "price": 91.0
+      },
+      {
+       "name": "Juventus:5|Udinese:3",
+       "price": 301.0
+      },
+      {
+       "name": "Juventus:5|Udinese:4",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:6|Udinese:0",
+       "price": 76.0
+      },
+      {
+       "name": "Juventus:6|Udinese:1",
+       "price": 91.0
+      },
+      {
+       "name": "Juventus:6|Udinese:2",
+       "price": 301.0
+      },
+      {
+       "name": "Juventus:6|Udinese:3",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:6|Udinese:4",
+       "price": 376.0
+      },
+      {
+       "name": "Juventus:6|Udinese:5",
+       "price": 376.0
+      },
+      {
+       "name": "Juventus:7|Udinese:0",
+       "price": 226.0
+      },
+      {
+       "name": "Juventus:7|Udinese:1",
+       "price": 301.0
+      },
+      {
+       "name": "Juventus:7|Udinese:2",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:7|Udinese:3",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:7|Udinese:4",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:8|Udinese:0",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:8|Udinese:1",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:8|Udinese:2",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:8|Udinese:3",
+       "price": 376.0
+      },
+      {
+       "name": "Juventus:9|Udinese:0",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:9|Udinese:1",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:9|Udinese:2",
+       "price": 376.0
+      },
+      {
+       "name": "Juventus:10|Udinese:0",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:10|Udinese:1",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:11|Udinese:0",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:0|Udinese:0",
+       "price": 12.0
+      },
+      {
+       "name": "Juventus:1|Udinese:1",
+       "price": 8.0
+      },
+      {
+       "name": "Juventus:2|Udinese:2",
+       "price": 15.0
+      },
+      {
+       "name": "Juventus:3|Udinese:3",
+       "price": 76.0
+      },
+      {
+       "name": "Juventus:4|Udinese:4",
+       "price": 401.0
+      },
+      {
+       "name": "Juventus:5|Udinese:5",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:1|Juventus:0",
+       "price": 14.0
+      },
+      {
+       "name": "Udinese:2|Juventus:0",
+       "price": 34.0
+      },
+      {
+       "name": "Udinese:2|Juventus:1",
+       "price": 17.0
+      },
+      {
+       "name": "Udinese:3|Juventus:0",
+       "price": 91.0
+      },
+      {
+       "name": "Udinese:3|Juventus:1",
+       "price": 61.0
+      },
+      {
+       "name": "Udinese:3|Juventus:2",
+       "price": 56.0
+      },
+      {
+       "name": "Udinese:4|Juventus:0",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:4|Juventus:1",
+       "price": 226.0
+      },
+      {
+       "name": "Udinese:4|Juventus:2",
+       "price": 251.0
+      },
+      {
+       "name": "Udinese:4|Juventus:3",
+       "price": 326.0
+      },
+      {
+       "name": "Udinese:5|Juventus:0",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:5|Juventus:1",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:5|Juventus:2",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:5|Juventus:3",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:5|Juventus:4",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:6|Juventus:0",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:6|Juventus:1",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:6|Juventus:2",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:6|Juventus:3",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:6|Juventus:4",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:6|Juventus:5",
+       "price": 401.0
+      },
+      {
+       "name": "Udinese:7|Juventus:0",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:7|Juventus:1",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:7|Juventus:2",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:7|Juventus:3",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:7|Juventus:4",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:8|Juventus:0",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:8|Juventus:1",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:8|Juventus:2",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:8|Juventus:3",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:9|Juventus:0",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:9|Juventus:1",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:9|Juventus:2",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:10|Juventus:0",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:10|Juventus:1",
+       "price": 376.0
+      },
+      {
+       "name": "Udinese:11|Juventus:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "c392b1fa1b32963c5daf3a415a0dfc2a",
@@ -430,8 +3556,8 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 1.21,
-     "away": 12.5,
+     "home": 1.2,
+     "away": 14.0,
      "draw": 6.75
     },
     "totals": []
@@ -439,45 +3565,493 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 1.23,
-     "away": 11.0,
-     "draw": 5.5
+     "home": 1.2,
+     "away": 12.0,
+     "draw": 6.0
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.63
+      "price": 1.56
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.23
+      "price": 2.33
      }
     ]
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 1.19,
-     "away": 12.0,
+     "home": 1.18,
+     "away": 13.0,
      "draw": 6.5
     },
     "totals": [
      {
       "side": "over",
       "line": 3.5,
-      "price": 2.35
+      "price": 2.4
      },
      {
       "side": "under",
       "line": 3.5,
-      "price": 1.55
+      "price": 1.52
      }
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 2.1
+      },
+      {
+       "name": "No",
+       "price": 1.67
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "AC Milan or Draw",
+       "price": 1.02
+      },
+      {
+       "name": "Parma or Draw",
+       "price": 4.33
+      },
+      {
+       "name": "AC Milan or Parma",
+       "price": 1.08
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "AC Milan",
+       "price": 1.02
+      },
+      {
+       "name": "Parma",
+       "price": 9.5
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:11Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.01,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.14,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 2.3,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 1.5,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 4.0,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 7.0,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 12.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 34.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 18.5,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 5.2,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.57,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 2.47,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.22,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.07,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.02,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:11Z",
+     "outcomes": [
+      {
+       "name": "AC Milan:1|Parma:0",
+       "price": 7.5
+      },
+      {
+       "name": "AC Milan:2|Parma:0",
+       "price": 6.0
+      },
+      {
+       "name": "AC Milan:2|Parma:1",
+       "price": 9.0
+      },
+      {
+       "name": "AC Milan:3|Parma:0",
+       "price": 7.0
+      },
+      {
+       "name": "AC Milan:3|Parma:1",
+       "price": 10.0
+      },
+      {
+       "name": "AC Milan:3|Parma:2",
+       "price": 23.0
+      },
+      {
+       "name": "AC Milan:4|Parma:0",
+       "price": 10.0
+      },
+      {
+       "name": "AC Milan:4|Parma:1",
+       "price": 13.0
+      },
+      {
+       "name": "AC Milan:4|Parma:2",
+       "price": 36.0
+      },
+      {
+       "name": "AC Milan:4|Parma:3",
+       "price": 91.0
+      },
+      {
+       "name": "AC Milan:5|Parma:0",
+       "price": 15.0
+      },
+      {
+       "name": "AC Milan:5|Parma:1",
+       "price": 23.0
+      },
+      {
+       "name": "AC Milan:5|Parma:2",
+       "price": 61.0
+      },
+      {
+       "name": "AC Milan:5|Parma:3",
+       "price": 251.0
+      },
+      {
+       "name": "AC Milan:5|Parma:4",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:6|Parma:0",
+       "price": 26.0
+      },
+      {
+       "name": "AC Milan:6|Parma:1",
+       "price": 56.0
+      },
+      {
+       "name": "AC Milan:6|Parma:2",
+       "price": 101.0
+      },
+      {
+       "name": "AC Milan:6|Parma:3",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:6|Parma:4",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:6|Parma:5",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:7|Parma:0",
+       "price": 76.0
+      },
+      {
+       "name": "AC Milan:7|Parma:1",
+       "price": 126.0
+      },
+      {
+       "name": "AC Milan:7|Parma:2",
+       "price": 326.0
+      },
+      {
+       "name": "AC Milan:7|Parma:3",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:7|Parma:4",
+       "price": 376.0
+      },
+      {
+       "name": "AC Milan:8|Parma:0",
+       "price": 151.0
+      },
+      {
+       "name": "AC Milan:8|Parma:1",
+       "price": 326.0
+      },
+      {
+       "name": "AC Milan:8|Parma:2",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:8|Parma:3",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:9|Parma:0",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:9|Parma:1",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:9|Parma:2",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:10|Parma:0",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:10|Parma:1",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:11|Parma:0",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:0|Parma:0",
+       "price": 15.0
+      },
+      {
+       "name": "AC Milan:1|Parma:1",
+       "price": 11.0
+      },
+      {
+       "name": "AC Milan:2|Parma:2",
+       "price": 20.0
+      },
+      {
+       "name": "AC Milan:3|Parma:3",
+       "price": 101.0
+      },
+      {
+       "name": "AC Milan:4|Parma:4",
+       "price": 401.0
+      },
+      {
+       "name": "AC Milan:5|Parma:5",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:1|AC Milan:0",
+       "price": 23.0
+      },
+      {
+       "name": "Parma:2|AC Milan:0",
+       "price": 71.0
+      },
+      {
+       "name": "Parma:2|AC Milan:1",
+       "price": 26.0
+      },
+      {
+       "name": "Parma:3|AC Milan:0",
+       "price": 276.0
+      },
+      {
+       "name": "Parma:3|AC Milan:1",
+       "price": 101.0
+      },
+      {
+       "name": "Parma:3|AC Milan:2",
+       "price": 91.0
+      },
+      {
+       "name": "Parma:4|AC Milan:0",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:4|AC Milan:1",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:4|AC Milan:2",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:4|AC Milan:3",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:5|AC Milan:0",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:5|AC Milan:1",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:5|AC Milan:2",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:5|AC Milan:3",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:5|AC Milan:4",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:6|AC Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:6|AC Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:6|AC Milan:2",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:6|AC Milan:3",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:6|AC Milan:4",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:6|AC Milan:5",
+       "price": 401.0
+      },
+      {
+       "name": "Parma:7|AC Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:7|AC Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:7|AC Milan:2",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:7|AC Milan:3",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:7|AC Milan:4",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:8|AC Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:8|AC Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:8|AC Milan:2",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:8|AC Milan:3",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:9|AC Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:9|AC Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:9|AC Milan:2",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:10|AC Milan:0",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:10|AC Milan:1",
+       "price": 376.0
+      },
+      {
+       "name": "Parma:11|AC Milan:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "b179b898dfd55412a2e75dfe42752adc",
@@ -498,20 +4072,20 @@
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.65
+      "price": 1.68
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.2
+      "price": 2.14
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 3.05,
-     "home": 2.25,
+     "away": 3.25,
+     "home": 2.2,
      "draw": 3.5
     },
     "totals": []
@@ -519,8 +4093,8 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 3.0,
-     "home": 2.2,
+     "away": 3.1,
+     "home": 2.15,
      "draw": 3.35
     },
     "totals": [
@@ -537,7 +4111,455 @@
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.57
+      },
+      {
+       "name": "No",
+       "price": 2.3
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Sassuolo or Draw",
+       "price": 1.62
+      },
+      {
+       "name": "Venezia or Draw",
+       "price": 1.3
+      },
+      {
+       "name": "Sassuolo or Venezia",
+       "price": 1.25
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Sassuolo",
+       "price": 2.25
+      },
+      {
+       "name": "Venezia",
+       "price": 1.56
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:08Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.02,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.22,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 1.72,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 2.93,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 5.4,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 9.5,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 15.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 81.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 13.25,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 4.05,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 2.04,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.37,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 1.13,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.04,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:08Z",
+     "outcomes": [
+      {
+       "name": "Venezia:1|Sassuolo:0",
+       "price": 8.5
+      },
+      {
+       "name": "Venezia:2|Sassuolo:0",
+       "price": 11.0
+      },
+      {
+       "name": "Venezia:2|Sassuolo:1",
+       "price": 8.0
+      },
+      {
+       "name": "Venezia:3|Sassuolo:0",
+       "price": 18.0
+      },
+      {
+       "name": "Venezia:3|Sassuolo:1",
+       "price": 13.0
+      },
+      {
+       "name": "Venezia:3|Sassuolo:2",
+       "price": 17.0
+      },
+      {
+       "name": "Venezia:4|Sassuolo:0",
+       "price": 41.0
+      },
+      {
+       "name": "Venezia:4|Sassuolo:1",
+       "price": 34.0
+      },
+      {
+       "name": "Venezia:4|Sassuolo:2",
+       "price": 41.0
+      },
+      {
+       "name": "Venezia:4|Sassuolo:3",
+       "price": 91.0
+      },
+      {
+       "name": "Venezia:5|Sassuolo:0",
+       "price": 126.0
+      },
+      {
+       "name": "Venezia:5|Sassuolo:1",
+       "price": 101.0
+      },
+      {
+       "name": "Venezia:5|Sassuolo:2",
+       "price": 126.0
+      },
+      {
+       "name": "Venezia:5|Sassuolo:3",
+       "price": 276.0
+      },
+      {
+       "name": "Venezia:5|Sassuolo:4",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:6|Sassuolo:0",
+       "price": 301.0
+      },
+      {
+       "name": "Venezia:6|Sassuolo:1",
+       "price": 326.0
+      },
+      {
+       "name": "Venezia:6|Sassuolo:2",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:6|Sassuolo:3",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:6|Sassuolo:4",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:6|Sassuolo:5",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:7|Sassuolo:0",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:7|Sassuolo:1",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:7|Sassuolo:2",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:7|Sassuolo:3",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:7|Sassuolo:4",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:8|Sassuolo:0",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:8|Sassuolo:1",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:8|Sassuolo:2",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:8|Sassuolo:3",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:9|Sassuolo:0",
+       "price": 401.0
+      },
+      {
+       "name": "Venezia:9|Sassuolo:1",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:9|Sassuolo:2",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:10|Sassuolo:0",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:10|Sassuolo:1",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:11|Sassuolo:0",
+       "price": 376.0
+      },
+      {
+       "name": "Venezia:0|Sassuolo:0",
+       "price": 13.0
+      },
+      {
+       "name": "Venezia:1|Sassuolo:1",
+       "price": 6.5
+      },
+      {
+       "name": "Venezia:2|Sassuolo:2",
+       "price": 11.0
+      },
+      {
+       "name": "Venezia:3|Sassuolo:3",
+       "price": 36.0
+      },
+      {
+       "name": "Venezia:4|Sassuolo:4",
+       "price": 201.0
+      },
+      {
+       "name": "Venezia:5|Sassuolo:5",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:1|Venezia:0",
+       "price": 10.0
+      },
+      {
+       "name": "Sassuolo:2|Venezia:0",
+       "price": 14.0
+      },
+      {
+       "name": "Sassuolo:2|Venezia:1",
+       "price": 10.0
+      },
+      {
+       "name": "Sassuolo:3|Venezia:0",
+       "price": 31.0
+      },
+      {
+       "name": "Sassuolo:3|Venezia:1",
+       "price": 20.0
+      },
+      {
+       "name": "Sassuolo:3|Venezia:2",
+       "price": 21.0
+      },
+      {
+       "name": "Sassuolo:4|Venezia:0",
+       "price": 91.0
+      },
+      {
+       "name": "Sassuolo:4|Venezia:1",
+       "price": 56.0
+      },
+      {
+       "name": "Sassuolo:4|Venezia:2",
+       "price": 67.0
+      },
+      {
+       "name": "Sassuolo:4|Venezia:3",
+       "price": 101.0
+      },
+      {
+       "name": "Sassuolo:5|Venezia:0",
+       "price": 301.0
+      },
+      {
+       "name": "Sassuolo:5|Venezia:1",
+       "price": 151.0
+      },
+      {
+       "name": "Sassuolo:5|Venezia:2",
+       "price": 276.0
+      },
+      {
+       "name": "Sassuolo:5|Venezia:3",
+       "price": 301.0
+      },
+      {
+       "name": "Sassuolo:5|Venezia:4",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:6|Venezia:0",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:6|Venezia:1",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:6|Venezia:2",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:6|Venezia:3",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:6|Venezia:4",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:6|Venezia:5",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:7|Venezia:0",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:7|Venezia:1",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:7|Venezia:2",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:7|Venezia:3",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:7|Venezia:4",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:8|Venezia:0",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:8|Venezia:1",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:8|Venezia:2",
+       "price": 401.0
+      },
+      {
+       "name": "Sassuolo:8|Venezia:3",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:9|Venezia:0",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:9|Venezia:1",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:9|Venezia:2",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:10|Venezia:0",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:10|Venezia:1",
+       "price": 376.0
+      },
+      {
+       "name": "Sassuolo:11|Venezia:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "e14f8c52d44db0f33abb0c108145fb09",
@@ -550,20 +4572,20 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 5.1,
-     "home": 1.56,
-     "draw": 3.95
+     "away": 5.0,
+     "home": 1.57,
+     "draw": 3.9
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.68
+      "price": 1.7
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.12
+      "price": 2.1
      }
     ]
    },
@@ -597,7 +4619,455 @@
     ]
    }
   },
-  "extras": {}
+  "extras": {
+   "sportsbet": {
+    "btts": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "price": 1.72
+      },
+      {
+       "name": "No",
+       "price": 2.0
+      }
+     ]
+    },
+    "double_chance": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Cagliari or Draw",
+       "price": 2.2
+      },
+      {
+       "name": "Fiorentina or Draw",
+       "price": 1.14
+      },
+      {
+       "name": "Cagliari or Fiorentina",
+       "price": 1.2
+      }
+     ]
+    },
+    "draw_no_bet": {
+     "last_update": "2026-12-04T11:08:25Z",
+     "outcomes": [
+      {
+       "name": "Cagliari",
+       "price": 3.5
+      },
+      {
+       "name": "Fiorentina",
+       "price": 1.24
+      }
+     ]
+    },
+    "alternate_totals": {
+     "last_update": "2026-12-04T11:08:46Z",
+     "outcomes": [
+      {
+       "name": "Over",
+       "price": 1.02,
+       "point": 0.5
+      },
+      {
+       "name": "Over",
+       "price": 1.2,
+       "point": 1.5
+      },
+      {
+       "name": "Over",
+       "price": 2.84,
+       "point": 3.5
+      },
+      {
+       "name": "Over",
+       "price": 1.7,
+       "point": 2.5
+      },
+      {
+       "name": "Over",
+       "price": 5.2,
+       "point": 4.5
+      },
+      {
+       "name": "Over",
+       "price": 9.5,
+       "point": 5.5
+      },
+      {
+       "name": "Over",
+       "price": 15.0,
+       "point": 6.5
+      },
+      {
+       "name": "Over",
+       "price": 67.0,
+       "point": 7.5
+      },
+      {
+       "name": "Under",
+       "price": 13.5,
+       "point": 0.5
+      },
+      {
+       "name": "Under",
+       "price": 4.25,
+       "point": 1.5
+      },
+      {
+       "name": "Under",
+       "price": 1.39,
+       "point": 3.5
+      },
+      {
+       "name": "Under",
+       "price": 2.08,
+       "point": 2.5
+      },
+      {
+       "name": "Under",
+       "price": 1.14,
+       "point": 4.5
+      },
+      {
+       "name": "Under",
+       "price": 1.04,
+       "point": 5.5
+      },
+      {
+       "name": "Under",
+       "price": 1.01,
+       "point": 6.5
+      },
+      {
+       "name": "Under",
+       "price": 1.0,
+       "point": 7.5
+      }
+     ]
+    },
+    "correct_score": {
+     "last_update": "2026-12-04T11:08:46Z",
+     "outcomes": [
+      {
+       "name": "Fiorentina:1|Cagliari:0",
+       "price": 7.5
+      },
+      {
+       "name": "Fiorentina:2|Cagliari:0",
+       "price": 8.0
+      },
+      {
+       "name": "Fiorentina:2|Cagliari:1",
+       "price": 7.5
+      },
+      {
+       "name": "Fiorentina:3|Cagliari:0",
+       "price": 12.0
+      },
+      {
+       "name": "Fiorentina:3|Cagliari:1",
+       "price": 11.0
+      },
+      {
+       "name": "Fiorentina:3|Cagliari:2",
+       "price": 18.0
+      },
+      {
+       "name": "Fiorentina:4|Cagliari:0",
+       "price": 19.0
+      },
+      {
+       "name": "Fiorentina:4|Cagliari:1",
+       "price": 20.0
+      },
+      {
+       "name": "Fiorentina:4|Cagliari:2",
+       "price": 36.0
+      },
+      {
+       "name": "Fiorentina:4|Cagliari:3",
+       "price": 101.0
+      },
+      {
+       "name": "Fiorentina:5|Cagliari:0",
+       "price": 51.0
+      },
+      {
+       "name": "Fiorentina:5|Cagliari:1",
+       "price": 51.0
+      },
+      {
+       "name": "Fiorentina:5|Cagliari:2",
+       "price": 101.0
+      },
+      {
+       "name": "Fiorentina:5|Cagliari:3",
+       "price": 226.0
+      },
+      {
+       "name": "Fiorentina:5|Cagliari:4",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:6|Cagliari:0",
+       "price": 126.0
+      },
+      {
+       "name": "Fiorentina:6|Cagliari:1",
+       "price": 101.0
+      },
+      {
+       "name": "Fiorentina:6|Cagliari:2",
+       "price": 251.0
+      },
+      {
+       "name": "Fiorentina:6|Cagliari:3",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:6|Cagliari:4",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:6|Cagliari:5",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:7|Cagliari:0",
+       "price": 301.0
+      },
+      {
+       "name": "Fiorentina:7|Cagliari:1",
+       "price": 376.0
+      },
+      {
+       "name": "Fiorentina:7|Cagliari:2",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:7|Cagliari:3",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:7|Cagliari:4",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:8|Cagliari:0",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:8|Cagliari:1",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:8|Cagliari:2",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:8|Cagliari:3",
+       "price": 376.0
+      },
+      {
+       "name": "Fiorentina:9|Cagliari:0",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:9|Cagliari:1",
+       "price": 401.0
+      },
+      {
+       "name": "Fiorentina:9|Cagliari:2",
+       "price": 376.0
+      },
+      {
+       "name": "Fiorentina:10|Cagliari:0",
+       "price": 376.0
+      },
+      {
+       "name": "Fiorentina:10|Cagliari:1",
+       "price": 376.0
+      },
+      {
+       "name": "Fiorentina:11|Cagliari:0",
+       "price": 376.0
+      },
+      {
+       "name": "Fiorentina:0|Cagliari:0",
+       "price": 12.0
+      },
+      {
+       "name": "Fiorentina:1|Cagliari:1",
+       "price": 7.5
+      },
+      {
+       "name": "Fiorentina:2|Cagliari:2",
+       "price": 12.0
+      },
+      {
+       "name": "Fiorentina:3|Cagliari:3",
+       "price": 46.0
+      },
+      {
+       "name": "Fiorentina:4|Cagliari:4",
+       "price": 326.0
+      },
+      {
+       "name": "Fiorentina:5|Cagliari:5",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:1|Fiorentina:0",
+       "price": 13.0
+      },
+      {
+       "name": "Cagliari:2|Fiorentina:0",
+       "price": 21.0
+      },
+      {
+       "name": "Cagliari:2|Fiorentina:1",
+       "price": 13.0
+      },
+      {
+       "name": "Cagliari:3|Fiorentina:0",
+       "price": 61.0
+      },
+      {
+       "name": "Cagliari:3|Fiorentina:1",
+       "price": 31.0
+      },
+      {
+       "name": "Cagliari:3|Fiorentina:2",
+       "price": 31.0
+      },
+      {
+       "name": "Cagliari:4|Fiorentina:0",
+       "price": 201.0
+      },
+      {
+       "name": "Cagliari:4|Fiorentina:1",
+       "price": 101.0
+      },
+      {
+       "name": "Cagliari:4|Fiorentina:2",
+       "price": 101.0
+      },
+      {
+       "name": "Cagliari:4|Fiorentina:3",
+       "price": 151.0
+      },
+      {
+       "name": "Cagliari:5|Fiorentina:0",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:5|Fiorentina:1",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:5|Fiorentina:2",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:5|Fiorentina:3",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:5|Fiorentina:4",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:6|Fiorentina:0",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:6|Fiorentina:1",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:6|Fiorentina:2",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:6|Fiorentina:3",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:6|Fiorentina:4",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:6|Fiorentina:5",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:7|Fiorentina:0",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:7|Fiorentina:1",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:7|Fiorentina:2",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:7|Fiorentina:3",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:7|Fiorentina:4",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:8|Fiorentina:0",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:8|Fiorentina:1",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:8|Fiorentina:2",
+       "price": 401.0
+      },
+      {
+       "name": "Cagliari:8|Fiorentina:3",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:9|Fiorentina:0",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:9|Fiorentina:1",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:9|Fiorentina:2",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:10|Fiorentina:0",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:10|Fiorentina:1",
+       "price": 376.0
+      },
+      {
+       "name": "Cagliari:11|Fiorentina:0",
+       "price": 376.0
+      }
+     ]
+    }
+   }
+  }
  },
  {
   "id": "1b63a3566be0565c98f62582f98a34e3",
@@ -619,15 +5089,35 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 2.28,
+     "away": 2.25,
      "home": 2.7,
+     "draw": 3.65
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.2
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.65
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 2.2,
+     "home": 2.75,
      "draw": 3.6
     },
     "totals": [
      {
       "side": "over",
       "line": 3.5,
-      "price": 2.18
+      "price": 2.12
      },
      {
       "side": "under",
@@ -650,8 +5140,8 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 2.5,
-     "away": 2.85,
+     "home": 2.6,
+     "away": 2.75,
      "draw": 3.25
     },
     "totals": []
@@ -659,8 +5149,8 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 2.43,
-     "away": 2.7,
+     "home": 2.4,
+     "away": 2.75,
      "draw": 3.25
     },
     "totals": [
@@ -673,6 +5163,26 @@
       "side": "under",
       "line": 2.5,
       "price": 1.83
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 2.45,
+     "away": 2.7,
+     "draw": 3.15
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.9
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.8
      }
     ]
    }
@@ -690,8 +5200,8 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 2.7,
-     "away": 2.45,
+     "home": 2.65,
+     "away": 2.5,
      "draw": 3.5
     },
     "totals": []
@@ -713,6 +5223,26 @@
       "side": "under",
       "line": 2.5,
       "price": 1.97
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 2.6,
+     "away": 2.45,
+     "draw": 3.3
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.8
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.92
      }
     ]
    }
@@ -755,6 +5285,26 @@
      "draw": 4.3
     },
     "totals": []
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 5.5,
+     "home": 1.5,
+     "draw": 4.0
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.65
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.1
+     }
+    ]
    }
   },
   "extras": {}
@@ -780,19 +5330,39 @@
     "title": "TABtouch",
     "h2h": {
      "away": 1.95,
-     "home": 3.3,
+     "home": 3.35,
      "draw": 3.6
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.57
+      "price": 1.6
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.32
+      "price": 2.28
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 2.05,
+     "home": 3.25,
+     "draw": 3.3
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.58
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.25
      }
     ]
    }
@@ -819,9 +5389,29 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 1.22,
+     "home": 1.21,
      "away": 10.0,
      "draw": 6.1
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 1.96
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.8
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 1.19,
+     "away": 10.0,
+     "draw": 6.5
     },
     "totals": [
      {
@@ -832,7 +5422,7 @@
      {
       "side": "under",
       "line": 3.5,
-      "price": 1.81
+      "price": 1.77
      }
     ]
    }
@@ -859,20 +5449,40 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 1.6,
-     "home": 4.8,
+     "away": 1.61,
+     "home": 4.75,
      "draw": 3.9
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.67
+      "price": 1.66
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.15
+      "price": 2.18
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 1.63,
+     "home": 4.4,
+     "draw": 3.85
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.65
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.12
      }
     ]
    }
@@ -890,8 +5500,8 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 3.05,
-     "home": 2.25,
+     "away": 3.0,
+     "home": 2.35,
      "draw": 3.45
     },
     "totals": []
@@ -913,6 +5523,26 @@
       "side": "under",
       "line": 2.5,
       "price": 1.88
+     }
+    ]
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 2.9,
+     "home": 2.2,
+     "draw": 3.3
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.8
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.91
      }
     ]
    }
@@ -946,6 +5576,15 @@
       "price": 2.02
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.79,
+     "away": 4.3,
+     "draw": 3.8
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -977,6 +5616,15 @@
       "price": 2.2
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.32,
+     "away": 8.5,
+     "draw": 5.6
+    },
+    "totals": []
    }
   },
   "extras": {}
