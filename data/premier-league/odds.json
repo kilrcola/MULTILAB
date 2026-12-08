@@ -1,5085 +1,5 @@
 [
  {
-  "id": "04d179c8e39e54b01cb2a4477a92b5f5",
-  "kickoff_utc": "2026-12-05T12:30:00Z",
-  "home": "Chelsea",
-  "away": "Liverpool",
-  "home_api": "Chelsea",
-  "away_api": "Liverpool",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "home": 3.3,
-     "away": 2.0,
-     "draw": 3.7
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.2
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.65
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "home": 3.4,
-     "away": 2.02,
-     "draw": 3.8
-    },
-    "totals": []
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "home": 3.2,
-     "away": 1.97,
-     "draw": 3.7
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.38
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.56
-     }
-    ]
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.4
-      },
-      {
-       "name": "No",
-       "price": 2.75
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Chelsea or Draw",
-       "price": 1.72
-      },
-      {
-       "name": "Liverpool or Draw",
-       "price": 1.28
-      },
-      {
-       "name": "Chelsea or Liverpool",
-       "price": 1.22
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:58Z",
-     "outcomes": [
-      {
-       "name": "Chelsea",
-       "price": 2.45
-      },
-      {
-       "name": "Liverpool",
-       "price": 1.5
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:58Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.01,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.13,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 1.46,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 2.23,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 4.0,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 6.5,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 12.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 34.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 20.0,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 5.4,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 2.6,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.61,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 1.22,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.08,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.02,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:58Z",
-     "outcomes": [
-      {
-       "name": "Chelsea:1|Liverpool:0",
-       "price": 13.0
-      },
-      {
-       "name": "Chelsea:2|Liverpool:0",
-       "price": 15.0
-      },
-      {
-       "name": "Chelsea:2|Liverpool:1",
-       "price": 10.0
-      },
-      {
-       "name": "Chelsea:3|Liverpool:0",
-       "price": 36.0
-      },
-      {
-       "name": "Chelsea:3|Liverpool:1",
-       "price": 19.0
-      },
-      {
-       "name": "Chelsea:3|Liverpool:2",
-       "price": 18.0
-      },
-      {
-       "name": "Chelsea:4|Liverpool:0",
-       "price": 91.0
-      },
-      {
-       "name": "Chelsea:4|Liverpool:1",
-       "price": 51.0
-      },
-      {
-       "name": "Chelsea:4|Liverpool:2",
-       "price": 56.0
-      },
-      {
-       "name": "Chelsea:4|Liverpool:3",
-       "price": 67.0
-      },
-      {
-       "name": "Chelsea:5|Liverpool:0",
-       "price": 251.0
-      },
-      {
-       "name": "Chelsea:5|Liverpool:1",
-       "price": 151.0
-      },
-      {
-       "name": "Chelsea:5|Liverpool:2",
-       "price": 151.0
-      },
-      {
-       "name": "Chelsea:5|Liverpool:3",
-       "price": 276.0
-      },
-      {
-       "name": "Chelsea:5|Liverpool:4",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:6|Liverpool:0",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:6|Liverpool:1",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:6|Liverpool:2",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:6|Liverpool:3",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:6|Liverpool:4",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:6|Liverpool:5",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:7|Liverpool:0",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:7|Liverpool:1",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:7|Liverpool:2",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:7|Liverpool:3",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:7|Liverpool:4",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:8|Liverpool:0",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:8|Liverpool:1",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:8|Liverpool:2",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:8|Liverpool:3",
-       "price": 401.0
-      },
-      {
-       "name": "Chelsea:9|Liverpool:0",
-       "price": 376.0
-      },
-      {
-       "name": "Chelsea:9|Liverpool:1",
-       "price": 376.0
-      },
-      {
-       "name": "Chelsea:9|Liverpool:2",
-       "price": 376.0
-      },
-      {
-       "name": "Chelsea:10|Liverpool:0",
-       "price": 376.0
-      },
-      {
-       "name": "Chelsea:10|Liverpool:1",
-       "price": 376.0
-      },
-      {
-       "name": "Chelsea:11|Liverpool:0",
-       "price": 376.0
-      },
-      {
-       "name": "Chelsea:0|Liverpool:0",
-       "price": 15.0
-      },
-      {
-       "name": "Chelsea:1|Liverpool:1",
-       "price": 7.5
-      },
-      {
-       "name": "Chelsea:2|Liverpool:2",
-       "price": 10.0
-      },
-      {
-       "name": "Chelsea:3|Liverpool:3",
-       "price": 23.0
-      },
-      {
-       "name": "Chelsea:4|Liverpool:4",
-       "price": 101.0
-      },
-      {
-       "name": "Chelsea:5|Liverpool:5",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:1|Chelsea:0",
-       "price": 10.0
-      },
-      {
-       "name": "Liverpool:2|Chelsea:0",
-       "price": 12.0
-      },
-      {
-       "name": "Liverpool:2|Chelsea:1",
-       "price": 8.0
-      },
-      {
-       "name": "Liverpool:3|Chelsea:0",
-       "price": 15.0
-      },
-      {
-       "name": "Liverpool:3|Chelsea:1",
-       "price": 13.0
-      },
-      {
-       "name": "Liverpool:3|Chelsea:2",
-       "price": 14.0
-      },
-      {
-       "name": "Liverpool:4|Chelsea:0",
-       "price": 34.0
-      },
-      {
-       "name": "Liverpool:4|Chelsea:1",
-       "price": 23.0
-      },
-      {
-       "name": "Liverpool:4|Chelsea:2",
-       "price": 26.0
-      },
-      {
-       "name": "Liverpool:4|Chelsea:3",
-       "price": 51.0
-      },
-      {
-       "name": "Liverpool:5|Chelsea:0",
-       "price": 81.0
-      },
-      {
-       "name": "Liverpool:5|Chelsea:1",
-       "price": 61.0
-      },
-      {
-       "name": "Liverpool:5|Chelsea:2",
-       "price": 67.0
-      },
-      {
-       "name": "Liverpool:5|Chelsea:3",
-       "price": 126.0
-      },
-      {
-       "name": "Liverpool:5|Chelsea:4",
-       "price": 301.0
-      },
-      {
-       "name": "Liverpool:6|Chelsea:0",
-       "price": 201.0
-      },
-      {
-       "name": "Liverpool:6|Chelsea:1",
-       "price": 151.0
-      },
-      {
-       "name": "Liverpool:6|Chelsea:2",
-       "price": 226.0
-      },
-      {
-       "name": "Liverpool:6|Chelsea:3",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:6|Chelsea:4",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:6|Chelsea:5",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:7|Chelsea:0",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:7|Chelsea:1",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:7|Chelsea:2",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:7|Chelsea:3",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:7|Chelsea:4",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:8|Chelsea:0",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:8|Chelsea:1",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:8|Chelsea:2",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:8|Chelsea:3",
-       "price": 376.0
-      },
-      {
-       "name": "Liverpool:9|Chelsea:0",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:9|Chelsea:1",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:9|Chelsea:2",
-       "price": 376.0
-      },
-      {
-       "name": "Liverpool:10|Chelsea:0",
-       "price": 376.0
-      },
-      {
-       "name": "Liverpool:10|Chelsea:1",
-       "price": 401.0
-      },
-      {
-       "name": "Liverpool:11|Chelsea:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "c1b32a69a95876364c09e6c6fbae8a18",
-  "kickoff_utc": "2026-12-05T15:00:00Z",
-  "home": "Aston Villa",
-  "away": "Crystal Palace",
-  "home_api": "Aston Villa",
-  "away_api": "Crystal Palace",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "home": 1.65,
-     "away": 4.6,
-     "draw": 4.0
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.58
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.35
-     }
-    ]
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "home": 1.61,
-     "away": 4.7,
-     "draw": 3.95
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.35
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.57
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "home": 1.68,
-     "away": 4.8,
-     "draw": 4.1
-    },
-    "totals": []
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.57
-      },
-      {
-       "name": "No",
-       "price": 2.3
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Aston Villa or Draw",
-       "price": 1.14
-      },
-      {
-       "name": "Crystal Palace or Draw",
-       "price": 2.1
-      },
-      {
-       "name": "Aston Villa or Crystal Palace",
-       "price": 1.2
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:19Z",
-     "outcomes": [
-      {
-       "name": "Aston Villa",
-       "price": 1.26
-      },
-      {
-       "name": "Crystal Palace",
-       "price": 3.3
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:19Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.02,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.17,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 2.47,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 1.54,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 4.6,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 8.0,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 13.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 41.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 16.25,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 4.65,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 1.5,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 2.36,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.17,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.06,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.01,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:19Z",
-     "outcomes": [
-      {
-       "name": "Aston Villa:1|Crystal Palace:0",
-       "price": 8.5
-      },
-      {
-       "name": "Aston Villa:2|Crystal Palace:0",
-       "price": 9.0
-      },
-      {
-       "name": "Aston Villa:2|Crystal Palace:1",
-       "price": 7.5
-      },
-      {
-       "name": "Aston Villa:3|Crystal Palace:0",
-       "price": 12.0
-      },
-      {
-       "name": "Aston Villa:3|Crystal Palace:1",
-       "price": 11.0
-      },
-      {
-       "name": "Aston Villa:3|Crystal Palace:2",
-       "price": 15.0
-      },
-      {
-       "name": "Aston Villa:4|Crystal Palace:0",
-       "price": 20.0
-      },
-      {
-       "name": "Aston Villa:4|Crystal Palace:1",
-       "price": 18.0
-      },
-      {
-       "name": "Aston Villa:4|Crystal Palace:2",
-       "price": 26.0
-      },
-      {
-       "name": "Aston Villa:4|Crystal Palace:3",
-       "price": 71.0
-      },
-      {
-       "name": "Aston Villa:5|Crystal Palace:0",
-       "price": 51.0
-      },
-      {
-       "name": "Aston Villa:5|Crystal Palace:1",
-       "price": 46.0
-      },
-      {
-       "name": "Aston Villa:5|Crystal Palace:2",
-       "price": 76.0
-      },
-      {
-       "name": "Aston Villa:5|Crystal Palace:3",
-       "price": 126.0
-      },
-      {
-       "name": "Aston Villa:5|Crystal Palace:4",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:6|Crystal Palace:0",
-       "price": 101.0
-      },
-      {
-       "name": "Aston Villa:6|Crystal Palace:1",
-       "price": 101.0
-      },
-      {
-       "name": "Aston Villa:6|Crystal Palace:2",
-       "price": 201.0
-      },
-      {
-       "name": "Aston Villa:6|Crystal Palace:3",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:6|Crystal Palace:4",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:6|Crystal Palace:5",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:7|Crystal Palace:0",
-       "price": 326.0
-      },
-      {
-       "name": "Aston Villa:7|Crystal Palace:1",
-       "price": 376.0
-      },
-      {
-       "name": "Aston Villa:7|Crystal Palace:2",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:7|Crystal Palace:3",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:7|Crystal Palace:4",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:8|Crystal Palace:0",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:8|Crystal Palace:1",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:8|Crystal Palace:2",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:8|Crystal Palace:3",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:9|Crystal Palace:0",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:9|Crystal Palace:1",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:9|Crystal Palace:2",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:10|Crystal Palace:0",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:10|Crystal Palace:1",
-       "price": 401.0
-      },
-      {
-       "name": "Aston Villa:11|Crystal Palace:0",
-       "price": 376.0
-      },
-      {
-       "name": "Aston Villa:0|Crystal Palace:0",
-       "price": 14.0
-      },
-      {
-       "name": "Aston Villa:1|Crystal Palace:1",
-       "price": 7.5
-      },
-      {
-       "name": "Aston Villa:2|Crystal Palace:2",
-       "price": 12.0
-      },
-      {
-       "name": "Aston Villa:3|Crystal Palace:3",
-       "price": 36.0
-      },
-      {
-       "name": "Aston Villa:4|Crystal Palace:4",
-       "price": 201.0
-      },
-      {
-       "name": "Aston Villa:5|Crystal Palace:5",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:1|Aston Villa:0",
-       "price": 13.0
-      },
-      {
-       "name": "Crystal Palace:2|Aston Villa:0",
-       "price": 21.0
-      },
-      {
-       "name": "Crystal Palace:2|Aston Villa:1",
-       "price": 13.0
-      },
-      {
-       "name": "Crystal Palace:3|Aston Villa:0",
-       "price": 56.0
-      },
-      {
-       "name": "Crystal Palace:3|Aston Villa:1",
-       "price": 26.0
-      },
-      {
-       "name": "Crystal Palace:3|Aston Villa:2",
-       "price": 26.0
-      },
-      {
-       "name": "Crystal Palace:4|Aston Villa:0",
-       "price": 151.0
-      },
-      {
-       "name": "Crystal Palace:4|Aston Villa:1",
-       "price": 91.0
-      },
-      {
-       "name": "Crystal Palace:4|Aston Villa:2",
-       "price": 81.0
-      },
-      {
-       "name": "Crystal Palace:4|Aston Villa:3",
-       "price": 101.0
-      },
-      {
-       "name": "Crystal Palace:5|Aston Villa:0",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:5|Aston Villa:1",
-       "price": 326.0
-      },
-      {
-       "name": "Crystal Palace:5|Aston Villa:2",
-       "price": 251.0
-      },
-      {
-       "name": "Crystal Palace:5|Aston Villa:3",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:5|Aston Villa:4",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:6|Aston Villa:0",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:6|Aston Villa:1",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:6|Aston Villa:2",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:6|Aston Villa:3",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:6|Aston Villa:4",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:6|Aston Villa:5",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:7|Aston Villa:0",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:7|Aston Villa:1",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:7|Aston Villa:2",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:7|Aston Villa:3",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:7|Aston Villa:4",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:8|Aston Villa:0",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:8|Aston Villa:1",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:8|Aston Villa:2",
-       "price": 401.0
-      },
-      {
-       "name": "Crystal Palace:8|Aston Villa:3",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:9|Aston Villa:0",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:9|Aston Villa:1",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:9|Aston Villa:2",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:10|Aston Villa:0",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:10|Aston Villa:1",
-       "price": 376.0
-      },
-      {
-       "name": "Crystal Palace:11|Aston Villa:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "88d35821624d281c227d9e8d6aa4e2b8",
-  "kickoff_utc": "2026-12-05T15:00:00Z",
-  "home": "Bournemouth",
-  "away": "Hull",
-  "home_api": "Bournemouth",
-  "away_api": "Hull City",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "home": 1.36,
-     "away": 7.5,
-     "draw": 4.85
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.63
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.25
-     }
-    ]
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "home": 1.35,
-     "away": 7.5,
-     "draw": 4.75
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.61
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.3
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "home": 1.38,
-     "away": 7.75,
-     "draw": 4.9
-    },
-    "totals": []
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.83
-      },
-      {
-       "name": "No",
-       "price": 1.83
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Bournemouth or Draw",
-       "price": 1.06
-      },
-      {
-       "name": "Hull City or Draw",
-       "price": 2.88
-      },
-      {
-       "name": "Bournemouth or Hull City",
-       "price": 1.14
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:56Z",
-     "outcomes": [
-      {
-       "name": "Bournemouth",
-       "price": 1.1
-      },
-      {
-       "name": "Hull City",
-       "price": 5.6
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:56Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.02,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.17,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 2.65,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 1.61,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 4.65,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 8.5,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 13.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 41.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 15.25,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 4.6,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 1.44,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 2.24,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.17,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.05,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.01,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:56Z",
-     "outcomes": [
-      {
-       "name": "Bournemouth:1|Hull City:0",
-       "price": 7.0
-      },
-      {
-       "name": "Bournemouth:2|Hull City:0",
-       "price": 6.5
-      },
-      {
-       "name": "Bournemouth:2|Hull City:1",
-       "price": 7.5
-      },
-      {
-       "name": "Bournemouth:3|Hull City:0",
-       "price": 9.0
-      },
-      {
-       "name": "Bournemouth:3|Hull City:1",
-       "price": 10.0
-      },
-      {
-       "name": "Bournemouth:3|Hull City:2",
-       "price": 20.0
-      },
-      {
-       "name": "Bournemouth:4|Hull City:0",
-       "price": 13.0
-      },
-      {
-       "name": "Bournemouth:4|Hull City:1",
-       "price": 15.0
-      },
-      {
-       "name": "Bournemouth:4|Hull City:2",
-       "price": 36.0
-      },
-      {
-       "name": "Bournemouth:4|Hull City:3",
-       "price": 101.0
-      },
-      {
-       "name": "Bournemouth:5|Hull City:0",
-       "price": 26.0
-      },
-      {
-       "name": "Bournemouth:5|Hull City:1",
-       "price": 34.0
-      },
-      {
-       "name": "Bournemouth:5|Hull City:2",
-       "price": 67.0
-      },
-      {
-       "name": "Bournemouth:5|Hull City:3",
-       "price": 201.0
-      },
-      {
-       "name": "Bournemouth:5|Hull City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:6|Hull City:0",
-       "price": 61.0
-      },
-      {
-       "name": "Bournemouth:6|Hull City:1",
-       "price": 81.0
-      },
-      {
-       "name": "Bournemouth:6|Hull City:2",
-       "price": 176.0
-      },
-      {
-       "name": "Bournemouth:6|Hull City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:6|Hull City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:6|Hull City:5",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:7|Hull City:0",
-       "price": 151.0
-      },
-      {
-       "name": "Bournemouth:7|Hull City:1",
-       "price": 176.0
-      },
-      {
-       "name": "Bournemouth:7|Hull City:2",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:7|Hull City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:7|Hull City:4",
-       "price": 376.0
-      },
-      {
-       "name": "Bournemouth:8|Hull City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:8|Hull City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:8|Hull City:2",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:8|Hull City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:9|Hull City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:9|Hull City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:9|Hull City:2",
-       "price": 376.0
-      },
-      {
-       "name": "Bournemouth:10|Hull City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:10|Hull City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:11|Hull City:0",
-       "price": 376.0
-      },
-      {
-       "name": "Bournemouth:0|Hull City:0",
-       "price": 13.0
-      },
-      {
-       "name": "Bournemouth:1|Hull City:1",
-       "price": 8.5
-      },
-      {
-       "name": "Bournemouth:2|Hull City:2",
-       "price": 14.0
-      },
-      {
-       "name": "Bournemouth:3|Hull City:3",
-       "price": 56.0
-      },
-      {
-       "name": "Bournemouth:4|Hull City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Bournemouth:5|Hull City:5",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:1|Bournemouth:0",
-       "price": 15.0
-      },
-      {
-       "name": "Hull City:2|Bournemouth:0",
-       "price": 36.0
-      },
-      {
-       "name": "Hull City:2|Bournemouth:1",
-       "price": 17.0
-      },
-      {
-       "name": "Hull City:3|Bournemouth:0",
-       "price": 101.0
-      },
-      {
-       "name": "Hull City:3|Bournemouth:1",
-       "price": 61.0
-      },
-      {
-       "name": "Hull City:3|Bournemouth:2",
-       "price": 51.0
-      },
-      {
-       "name": "Hull City:4|Bournemouth:0",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:4|Bournemouth:1",
-       "price": 226.0
-      },
-      {
-       "name": "Hull City:4|Bournemouth:2",
-       "price": 201.0
-      },
-      {
-       "name": "Hull City:4|Bournemouth:3",
-       "price": 251.0
-      },
-      {
-       "name": "Hull City:5|Bournemouth:0",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:5|Bournemouth:1",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:5|Bournemouth:2",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:5|Bournemouth:3",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:5|Bournemouth:4",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:6|Bournemouth:0",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:6|Bournemouth:1",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:6|Bournemouth:2",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:6|Bournemouth:3",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:6|Bournemouth:4",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:6|Bournemouth:5",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:7|Bournemouth:0",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:7|Bournemouth:1",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:7|Bournemouth:2",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:7|Bournemouth:3",
-       "price": 401.0
-      },
-      {
-       "name": "Hull City:7|Bournemouth:4",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:8|Bournemouth:0",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:8|Bournemouth:1",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:8|Bournemouth:2",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:8|Bournemouth:3",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:9|Bournemouth:0",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:9|Bournemouth:1",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:9|Bournemouth:2",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:10|Bournemouth:0",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:10|Bournemouth:1",
-       "price": 376.0
-      },
-      {
-       "name": "Hull City:11|Bournemouth:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "fead8c029f933d58e55e0bd36236e87e",
-  "kickoff_utc": "2026-12-05T15:00:00Z",
-  "home": "Man United",
-  "away": "Coventry",
-  "home_api": "Manchester United",
-  "away_api": "Coventry City",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "away": 5.25,
-     "home": 1.5,
-     "draw": 4.6
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.15
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.68
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "away": 5.6,
-     "home": 1.52,
-     "draw": 4.7
-    },
-    "totals": []
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "away": 5.2,
-     "home": 1.5,
-     "draw": 4.35
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.18
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.67
-     }
-    ]
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.53
-      },
-      {
-       "name": "No",
-       "price": 2.4
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Coventry City or Draw",
-       "price": 2.4
-      },
-      {
-       "name": "Manchester United or Draw",
-       "price": 1.12
-      },
-      {
-       "name": "Coventry City or Manchester United",
-       "price": 1.14
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:19Z",
-     "outcomes": [
-      {
-       "name": "Coventry City",
-       "price": 4.0
-      },
-      {
-       "name": "Manchester United",
-       "price": 1.18
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:19Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.01,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.13,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 1.43,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 2.14,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 3.7,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 6.0,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 11.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 34.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 21.0,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 5.5,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 2.71,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.65,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 1.25,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.1,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.02,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:19Z",
-     "outcomes": [
-      {
-       "name": "Manchester United:1|Coventry City:0",
-       "price": 9.5
-      },
-      {
-       "name": "Manchester United:2|Coventry City:0",
-       "price": 9.0
-      },
-      {
-       "name": "Manchester United:2|Coventry City:1",
-       "price": 7.5
-      },
-      {
-       "name": "Manchester United:3|Coventry City:0",
-       "price": 11.0
-      },
-      {
-       "name": "Manchester United:3|Coventry City:1",
-       "price": 10.0
-      },
-      {
-       "name": "Manchester United:3|Coventry City:2",
-       "price": 14.0
-      },
-      {
-       "name": "Manchester United:4|Coventry City:0",
-       "price": 15.0
-      },
-      {
-       "name": "Manchester United:4|Coventry City:1",
-       "price": 15.0
-      },
-      {
-       "name": "Manchester United:4|Coventry City:2",
-       "price": 23.0
-      },
-      {
-       "name": "Manchester United:4|Coventry City:3",
-       "price": 61.0
-      },
-      {
-       "name": "Manchester United:5|Coventry City:0",
-       "price": 34.0
-      },
-      {
-       "name": "Manchester United:5|Coventry City:1",
-       "price": 34.0
-      },
-      {
-       "name": "Manchester United:5|Coventry City:2",
-       "price": 56.0
-      },
-      {
-       "name": "Manchester United:5|Coventry City:3",
-       "price": 101.0
-      },
-      {
-       "name": "Manchester United:5|Coventry City:4",
-       "price": 326.0
-      },
-      {
-       "name": "Manchester United:6|Coventry City:0",
-       "price": 76.0
-      },
-      {
-       "name": "Manchester United:6|Coventry City:1",
-       "price": 76.0
-      },
-      {
-       "name": "Manchester United:6|Coventry City:2",
-       "price": 101.0
-      },
-      {
-       "name": "Manchester United:6|Coventry City:3",
-       "price": 326.0
-      },
-      {
-       "name": "Manchester United:6|Coventry City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:6|Coventry City:5",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:7|Coventry City:0",
-       "price": 201.0
-      },
-      {
-       "name": "Manchester United:7|Coventry City:1",
-       "price": 201.0
-      },
-      {
-       "name": "Manchester United:7|Coventry City:2",
-       "price": 276.0
-      },
-      {
-       "name": "Manchester United:7|Coventry City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:7|Coventry City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:8|Coventry City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:8|Coventry City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:8|Coventry City:2",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:8|Coventry City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:9|Coventry City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:9|Coventry City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:9|Coventry City:2",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:10|Coventry City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:10|Coventry City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:11|Coventry City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester United:0|Coventry City:0",
-       "price": 18.0
-      },
-      {
-       "name": "Manchester United:1|Coventry City:1",
-       "price": 8.5
-      },
-      {
-       "name": "Manchester United:2|Coventry City:2",
-       "price": 12.0
-      },
-      {
-       "name": "Manchester United:3|Coventry City:3",
-       "price": 34.0
-      },
-      {
-       "name": "Manchester United:4|Coventry City:4",
-       "price": 151.0
-      },
-      {
-       "name": "Manchester United:5|Coventry City:5",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:1|Manchester United:0",
-       "price": 17.0
-      },
-      {
-       "name": "Coventry City:2|Manchester United:0",
-       "price": 26.0
-      },
-      {
-       "name": "Coventry City:2|Manchester United:1",
-       "price": 14.0
-      },
-      {
-       "name": "Coventry City:3|Manchester United:0",
-       "price": 71.0
-      },
-      {
-       "name": "Coventry City:3|Manchester United:1",
-       "price": 34.0
-      },
-      {
-       "name": "Coventry City:3|Manchester United:2",
-       "price": 26.0
-      },
-      {
-       "name": "Coventry City:4|Manchester United:0",
-       "price": 226.0
-      },
-      {
-       "name": "Coventry City:4|Manchester United:1",
-       "price": 91.0
-      },
-      {
-       "name": "Coventry City:4|Manchester United:2",
-       "price": 91.0
-      },
-      {
-       "name": "Coventry City:4|Manchester United:3",
-       "price": 101.0
-      },
-      {
-       "name": "Coventry City:5|Manchester United:0",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:5|Manchester United:1",
-       "price": 326.0
-      },
-      {
-       "name": "Coventry City:5|Manchester United:2",
-       "price": 276.0
-      },
-      {
-       "name": "Coventry City:5|Manchester United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:5|Manchester United:4",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:6|Manchester United:0",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:6|Manchester United:1",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:6|Manchester United:2",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:6|Manchester United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:6|Manchester United:4",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:6|Manchester United:5",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:7|Manchester United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:7|Manchester United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:7|Manchester United:2",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:7|Manchester United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Coventry City:7|Manchester United:4",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:8|Manchester United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:8|Manchester United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:8|Manchester United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:8|Manchester United:3",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:9|Manchester United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:9|Manchester United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:9|Manchester United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:10|Manchester United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:10|Manchester United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Coventry City:11|Manchester United:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "d9b748c2294aa4a1c25edef3545c3dc1",
-  "kickoff_utc": "2026-12-05T15:00:00Z",
-  "home": "Leeds",
-  "away": "Ipswich",
-  "home_api": "Leeds United",
-  "away_api": "Ipswich Town",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "away": 6.75,
-     "home": 1.42,
-     "draw": 4.5
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.7
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.12
-     }
-    ]
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "away": 6.4,
-     "home": 1.43,
-     "draw": 4.35
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.62
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.28
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "away": 7.0,
-     "home": 1.43,
-     "draw": 4.75
-    },
-    "totals": []
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.83
-      },
-      {
-       "name": "No",
-       "price": 1.91
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Ipswich Town or Draw",
-       "price": 2.75
-      },
-      {
-       "name": "Leeds United or Draw",
-       "price": 1.08
-      },
-      {
-       "name": "Ipswich Town or Leeds United",
-       "price": 1.14
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:18Z",
-     "outcomes": [
-      {
-       "name": "Ipswich Town",
-       "price": 5.0
-      },
-      {
-       "name": "Leeds United",
-       "price": 1.12
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:18Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.02,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.17,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 1.65,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 2.74,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 5.2,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 9.5,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 14.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 51.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 14.75,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 4.6,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 2.15,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.42,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 1.14,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.04,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.01,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:18Z",
-     "outcomes": [
-      {
-       "name": "Leeds United:1|Ipswich Town:0",
-       "price": 7.0
-      },
-      {
-       "name": "Leeds United:2|Ipswich Town:0",
-       "price": 6.5
-      },
-      {
-       "name": "Leeds United:2|Ipswich Town:1",
-       "price": 8.0
-      },
-      {
-       "name": "Leeds United:3|Ipswich Town:0",
-       "price": 9.5
-      },
-      {
-       "name": "Leeds United:3|Ipswich Town:1",
-       "price": 10.0
-      },
-      {
-       "name": "Leeds United:3|Ipswich Town:2",
-       "price": 19.0
-      },
-      {
-       "name": "Leeds United:4|Ipswich Town:0",
-       "price": 14.0
-      },
-      {
-       "name": "Leeds United:4|Ipswich Town:1",
-       "price": 17.0
-      },
-      {
-       "name": "Leeds United:4|Ipswich Town:2",
-       "price": 36.0
-      },
-      {
-       "name": "Leeds United:4|Ipswich Town:3",
-       "price": 91.0
-      },
-      {
-       "name": "Leeds United:5|Ipswich Town:0",
-       "price": 31.0
-      },
-      {
-       "name": "Leeds United:5|Ipswich Town:1",
-       "price": 36.0
-      },
-      {
-       "name": "Leeds United:5|Ipswich Town:2",
-       "price": 81.0
-      },
-      {
-       "name": "Leeds United:5|Ipswich Town:3",
-       "price": 226.0
-      },
-      {
-       "name": "Leeds United:5|Ipswich Town:4",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:6|Ipswich Town:0",
-       "price": 81.0
-      },
-      {
-       "name": "Leeds United:6|Ipswich Town:1",
-       "price": 91.0
-      },
-      {
-       "name": "Leeds United:6|Ipswich Town:2",
-       "price": 176.0
-      },
-      {
-       "name": "Leeds United:6|Ipswich Town:3",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:6|Ipswich Town:4",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:6|Ipswich Town:5",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:7|Ipswich Town:0",
-       "price": 226.0
-      },
-      {
-       "name": "Leeds United:7|Ipswich Town:1",
-       "price": 226.0
-      },
-      {
-       "name": "Leeds United:7|Ipswich Town:2",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:7|Ipswich Town:3",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:7|Ipswich Town:4",
-       "price": 376.0
-      },
-      {
-       "name": "Leeds United:8|Ipswich Town:0",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:8|Ipswich Town:1",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:8|Ipswich Town:2",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:8|Ipswich Town:3",
-       "price": 376.0
-      },
-      {
-       "name": "Leeds United:9|Ipswich Town:0",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:9|Ipswich Town:1",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:9|Ipswich Town:2",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:10|Ipswich Town:0",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:10|Ipswich Town:1",
-       "price": 401.0
-      },
-      {
-       "name": "Leeds United:11|Ipswich Town:0",
-       "price": 376.0
-      },
-      {
-       "name": "Leeds United:0|Ipswich Town:0",
-       "price": 13.0
-      },
-      {
-       "name": "Leeds United:1|Ipswich Town:1",
-       "price": 8.0
-      },
-      {
-       "name": "Leeds United:2|Ipswich Town:2",
-       "price": 14.0
-      },
-      {
-       "name": "Leeds United:3|Ipswich Town:3",
-       "price": 61.0
-      },
-      {
-       "name": "Leeds United:4|Ipswich Town:4",
-       "price": 301.0
-      },
-      {
-       "name": "Leeds United:5|Ipswich Town:5",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:1|Leeds United:0",
-       "price": 15.0
-      },
-      {
-       "name": "Ipswich Town:2|Leeds United:0",
-       "price": 34.0
-      },
-      {
-       "name": "Ipswich Town:2|Leeds United:1",
-       "price": 15.0
-      },
-      {
-       "name": "Ipswich Town:3|Leeds United:0",
-       "price": 91.0
-      },
-      {
-       "name": "Ipswich Town:3|Leeds United:1",
-       "price": 51.0
-      },
-      {
-       "name": "Ipswich Town:3|Leeds United:2",
-       "price": 46.0
-      },
-      {
-       "name": "Ipswich Town:4|Leeds United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:4|Leeds United:1",
-       "price": 201.0
-      },
-      {
-       "name": "Ipswich Town:4|Leeds United:2",
-       "price": 151.0
-      },
-      {
-       "name": "Ipswich Town:4|Leeds United:3",
-       "price": 226.0
-      },
-      {
-       "name": "Ipswich Town:5|Leeds United:0",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:5|Leeds United:1",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:5|Leeds United:2",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:5|Leeds United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:5|Leeds United:4",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:6|Leeds United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:6|Leeds United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:6|Leeds United:2",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:6|Leeds United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:6|Leeds United:4",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:6|Leeds United:5",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:7|Leeds United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:7|Leeds United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:7|Leeds United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:7|Leeds United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:7|Leeds United:4",
-       "price": 401.0
-      },
-      {
-       "name": "Ipswich Town:8|Leeds United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:8|Leeds United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:8|Leeds United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:8|Leeds United:3",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:9|Leeds United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:9|Leeds United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:9|Leeds United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:10|Leeds United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:10|Leeds United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Ipswich Town:11|Leeds United:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "dfaf905afe62b3d0dbfe1757da362f21",
-  "kickoff_utc": "2026-12-05T17:30:00Z",
-  "home": "Nott'm Forest",
-  "away": "Brighton",
-  "home_api": "Nottingham Forest",
-  "away_api": "Brighton and Hove Albion",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "away": 2.4,
-     "home": 2.8,
-     "draw": 3.3
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.83
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 1.93
-     }
-    ]
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "away": 2.35,
-     "home": 2.7,
-     "draw": 3.4
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.76
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.04
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "away": 2.4,
-     "home": 2.95,
-     "draw": 3.35
-    },
-    "totals": []
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.57
-      },
-      {
-       "name": "No",
-       "price": 2.3
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Brighton and Hove Albion or Draw",
-       "price": 1.36
-      },
-      {
-       "name": "Nottingham Forest or Draw",
-       "price": 1.53
-      },
-      {
-       "name": "Brighton and Hove Albion or Nottingham Forest",
-       "price": 1.3
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:44Z",
-     "outcomes": [
-      {
-       "name": "Brighton and Hove Albion",
-       "price": 1.66
-      },
-      {
-       "name": "Nottingham Forest",
-       "price": 2.1
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:44Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.02,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.22,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 1.8,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 3.12,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 5.5,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 10.0,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 21.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 81.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 12.5,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 4.0,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 1.94,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.33,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 1.13,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.03,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:44Z",
-     "outcomes": [
-      {
-       "name": "Nottingham Forest:1|Brighton and Hove Albion:0",
-       "price": 9.5
-      },
-      {
-       "name": "Nottingham Forest:2|Brighton and Hove Albion:0",
-       "price": 13.0
-      },
-      {
-       "name": "Nottingham Forest:2|Brighton and Hove Albion:1",
-       "price": 9.5
-      },
-      {
-       "name": "Nottingham Forest:3|Brighton and Hove Albion:0",
-       "price": 26.0
-      },
-      {
-       "name": "Nottingham Forest:3|Brighton and Hove Albion:1",
-       "price": 19.0
-      },
-      {
-       "name": "Nottingham Forest:3|Brighton and Hove Albion:2",
-       "price": 20.0
-      },
-      {
-       "name": "Nottingham Forest:4|Brighton and Hove Albion:0",
-       "price": 91.0
-      },
-      {
-       "name": "Nottingham Forest:4|Brighton and Hove Albion:1",
-       "price": 61.0
-      },
-      {
-       "name": "Nottingham Forest:4|Brighton and Hove Albion:2",
-       "price": 61.0
-      },
-      {
-       "name": "Nottingham Forest:4|Brighton and Hove Albion:3",
-       "price": 101.0
-      },
-      {
-       "name": "Nottingham Forest:5|Brighton and Hove Albion:0",
-       "price": 251.0
-      },
-      {
-       "name": "Nottingham Forest:5|Brighton and Hove Albion:1",
-       "price": 176.0
-      },
-      {
-       "name": "Nottingham Forest:5|Brighton and Hove Albion:2",
-       "price": 276.0
-      },
-      {
-       "name": "Nottingham Forest:5|Brighton and Hove Albion:3",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:5|Brighton and Hove Albion:4",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:6|Brighton and Hove Albion:0",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:6|Brighton and Hove Albion:1",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:6|Brighton and Hove Albion:2",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:6|Brighton and Hove Albion:3",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:6|Brighton and Hove Albion:4",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:6|Brighton and Hove Albion:5",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:7|Brighton and Hove Albion:0",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:7|Brighton and Hove Albion:1",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:7|Brighton and Hove Albion:2",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:7|Brighton and Hove Albion:3",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:7|Brighton and Hove Albion:4",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:8|Brighton and Hove Albion:0",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:8|Brighton and Hove Albion:1",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:8|Brighton and Hove Albion:2",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:8|Brighton and Hove Albion:3",
-       "price": 401.0
-      },
-      {
-       "name": "Nottingham Forest:9|Brighton and Hove Albion:0",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:9|Brighton and Hove Albion:1",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:9|Brighton and Hove Albion:2",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:10|Brighton and Hove Albion:0",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:10|Brighton and Hove Albion:1",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:11|Brighton and Hove Albion:0",
-       "price": 376.0
-      },
-      {
-       "name": "Nottingham Forest:0|Brighton and Hove Albion:0",
-       "price": 12.0
-      },
-      {
-       "name": "Nottingham Forest:1|Brighton and Hove Albion:1",
-       "price": 6.0
-      },
-      {
-       "name": "Nottingham Forest:2|Brighton and Hove Albion:2",
-       "price": 10.0
-      },
-      {
-       "name": "Nottingham Forest:3|Brighton and Hove Albion:3",
-       "price": 36.0
-      },
-      {
-       "name": "Nottingham Forest:4|Brighton and Hove Albion:4",
-       "price": 201.0
-      },
-      {
-       "name": "Nottingham Forest:5|Brighton and Hove Albion:5",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:1|Nottingham Forest:0",
-       "price": 8.5
-      },
-      {
-       "name": "Brighton and Hove Albion:2|Nottingham Forest:0",
-       "price": 12.0
-      },
-      {
-       "name": "Brighton and Hove Albion:2|Nottingham Forest:1",
-       "price": 8.0
-      },
-      {
-       "name": "Brighton and Hove Albion:3|Nottingham Forest:0",
-       "price": 20.0
-      },
-      {
-       "name": "Brighton and Hove Albion:3|Nottingham Forest:1",
-       "price": 15.0
-      },
-      {
-       "name": "Brighton and Hove Albion:3|Nottingham Forest:2",
-       "price": 18.0
-      },
-      {
-       "name": "Brighton and Hove Albion:4|Nottingham Forest:0",
-       "price": 56.0
-      },
-      {
-       "name": "Brighton and Hove Albion:4|Nottingham Forest:1",
-       "price": 41.0
-      },
-      {
-       "name": "Brighton and Hove Albion:4|Nottingham Forest:2",
-       "price": 56.0
-      },
-      {
-       "name": "Brighton and Hove Albion:4|Nottingham Forest:3",
-       "price": 91.0
-      },
-      {
-       "name": "Brighton and Hove Albion:5|Nottingham Forest:0",
-       "price": 151.0
-      },
-      {
-       "name": "Brighton and Hove Albion:5|Nottingham Forest:1",
-       "price": 101.0
-      },
-      {
-       "name": "Brighton and Hove Albion:5|Nottingham Forest:2",
-       "price": 151.0
-      },
-      {
-       "name": "Brighton and Hove Albion:5|Nottingham Forest:3",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:5|Nottingham Forest:4",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:6|Nottingham Forest:0",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:6|Nottingham Forest:1",
-       "price": 326.0
-      },
-      {
-       "name": "Brighton and Hove Albion:6|Nottingham Forest:2",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:6|Nottingham Forest:3",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:6|Nottingham Forest:4",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:6|Nottingham Forest:5",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:7|Nottingham Forest:0",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:7|Nottingham Forest:1",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:7|Nottingham Forest:2",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:7|Nottingham Forest:3",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:7|Nottingham Forest:4",
-       "price": 376.0
-      },
-      {
-       "name": "Brighton and Hove Albion:8|Nottingham Forest:0",
-       "price": 376.0
-      },
-      {
-       "name": "Brighton and Hove Albion:8|Nottingham Forest:1",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:8|Nottingham Forest:2",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:8|Nottingham Forest:3",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:9|Nottingham Forest:0",
-       "price": 376.0
-      },
-      {
-       "name": "Brighton and Hove Albion:9|Nottingham Forest:1",
-       "price": 401.0
-      },
-      {
-       "name": "Brighton and Hove Albion:9|Nottingham Forest:2",
-       "price": 376.0
-      },
-      {
-       "name": "Brighton and Hove Albion:10|Nottingham Forest:0",
-       "price": 376.0
-      },
-      {
-       "name": "Brighton and Hove Albion:10|Nottingham Forest:1",
-       "price": 376.0
-      },
-      {
-       "name": "Brighton and Hove Albion:11|Nottingham Forest:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
-  "kickoff_utc": "2026-12-05T20:00:00Z",
-  "home": "Brentford",
-  "away": "Man City",
-  "home_api": "Brentford",
-  "away_api": "Manchester City",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "home": 3.3,
-     "away": 1.95,
-     "draw": 3.85
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.28
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.6
-     }
-    ]
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "home": 3.2,
-     "away": 1.96,
-     "draw": 3.7
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 3.5,
-      "price": 2.28
-     },
-     {
-      "side": "under",
-      "line": 3.5,
-      "price": 1.61
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "home": 3.35,
-     "away": 2.0,
-     "draw": 3.9
-    },
-    "totals": []
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.45
-      },
-      {
-       "name": "No",
-       "price": 2.63
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Brentford or Draw",
-       "price": 1.72
-      },
-      {
-       "name": "Manchester City or Draw",
-       "price": 1.3
-      },
-      {
-       "name": "Brentford or Manchester City",
-       "price": 1.22
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:09:25Z",
-     "outcomes": [
-      {
-       "name": "Brentford",
-       "price": 2.45
-      },
-      {
-       "name": "Manchester City",
-       "price": 1.5
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:09:25Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.01,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.14,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 2.31,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 1.49,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 4.0,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 7.0,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 12.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 34.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 18.75,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 5.2,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 1.57,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 2.5,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.22,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.07,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.02,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:09:25Z",
-     "outcomes": [
-      {
-       "name": "Brentford:1|Manchester City:0",
-       "price": 13.0
-      },
-      {
-       "name": "Brentford:2|Manchester City:0",
-       "price": 15.0
-      },
-      {
-       "name": "Brentford:2|Manchester City:1",
-       "price": 10.0
-      },
-      {
-       "name": "Brentford:3|Manchester City:0",
-       "price": 34.0
-      },
-      {
-       "name": "Brentford:3|Manchester City:1",
-       "price": 19.0
-      },
-      {
-       "name": "Brentford:3|Manchester City:2",
-       "price": 19.0
-      },
-      {
-       "name": "Brentford:4|Manchester City:0",
-       "price": 81.0
-      },
-      {
-       "name": "Brentford:4|Manchester City:1",
-       "price": 51.0
-      },
-      {
-       "name": "Brentford:4|Manchester City:2",
-       "price": 51.0
-      },
-      {
-       "name": "Brentford:4|Manchester City:3",
-       "price": 71.0
-      },
-      {
-       "name": "Brentford:5|Manchester City:0",
-       "price": 226.0
-      },
-      {
-       "name": "Brentford:5|Manchester City:1",
-       "price": 176.0
-      },
-      {
-       "name": "Brentford:5|Manchester City:2",
-       "price": 151.0
-      },
-      {
-       "name": "Brentford:5|Manchester City:3",
-       "price": 201.0
-      },
-      {
-       "name": "Brentford:5|Manchester City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:6|Manchester City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:6|Manchester City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:6|Manchester City:2",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:6|Manchester City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:6|Manchester City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:6|Manchester City:5",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:7|Manchester City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:7|Manchester City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:7|Manchester City:2",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:7|Manchester City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:7|Manchester City:4",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:8|Manchester City:0",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:8|Manchester City:1",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:8|Manchester City:2",
-       "price": 376.0
-      },
-      {
-       "name": "Brentford:8|Manchester City:3",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:9|Manchester City:0",
-       "price": 376.0
-      },
-      {
-       "name": "Brentford:9|Manchester City:1",
-       "price": 376.0
-      },
-      {
-       "name": "Brentford:9|Manchester City:2",
-       "price": 401.0
-      },
-      {
-       "name": "Brentford:10|Manchester City:0",
-       "price": 376.0
-      },
-      {
-       "name": "Brentford:10|Manchester City:1",
-       "price": 376.0
-      },
-      {
-       "name": "Brentford:11|Manchester City:0",
-       "price": 376.0
-      },
-      {
-       "name": "Brentford:0|Manchester City:0",
-       "price": 15.0
-      },
-      {
-       "name": "Brentford:1|Manchester City:1",
-       "price": 7.5
-      },
-      {
-       "name": "Brentford:2|Manchester City:2",
-       "price": 10.0
-      },
-      {
-       "name": "Brentford:3|Manchester City:3",
-       "price": 26.0
-      },
-      {
-       "name": "Brentford:4|Manchester City:4",
-       "price": 126.0
-      },
-      {
-       "name": "Brentford:5|Manchester City:5",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:1|Brentford:0",
-       "price": 10.0
-      },
-      {
-       "name": "Manchester City:2|Brentford:0",
-       "price": 11.0
-      },
-      {
-       "name": "Manchester City:2|Brentford:1",
-       "price": 8.0
-      },
-      {
-       "name": "Manchester City:3|Brentford:0",
-       "price": 15.0
-      },
-      {
-       "name": "Manchester City:3|Brentford:1",
-       "price": 13.0
-      },
-      {
-       "name": "Manchester City:3|Brentford:2",
-       "price": 15.0
-      },
-      {
-       "name": "Manchester City:4|Brentford:0",
-       "price": 31.0
-      },
-      {
-       "name": "Manchester City:4|Brentford:1",
-       "price": 21.0
-      },
-      {
-       "name": "Manchester City:4|Brentford:2",
-       "price": 31.0
-      },
-      {
-       "name": "Manchester City:4|Brentford:3",
-       "price": 56.0
-      },
-      {
-       "name": "Manchester City:5|Brentford:0",
-       "price": 71.0
-      },
-      {
-       "name": "Manchester City:5|Brentford:1",
-       "price": 61.0
-      },
-      {
-       "name": "Manchester City:5|Brentford:2",
-       "price": 81.0
-      },
-      {
-       "name": "Manchester City:5|Brentford:3",
-       "price": 151.0
-      },
-      {
-       "name": "Manchester City:5|Brentford:4",
-       "price": 376.0
-      },
-      {
-       "name": "Manchester City:6|Brentford:0",
-       "price": 226.0
-      },
-      {
-       "name": "Manchester City:6|Brentford:1",
-       "price": 151.0
-      },
-      {
-       "name": "Manchester City:6|Brentford:2",
-       "price": 226.0
-      },
-      {
-       "name": "Manchester City:6|Brentford:3",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:6|Brentford:4",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:6|Brentford:5",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:7|Brentford:0",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:7|Brentford:1",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:7|Brentford:2",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:7|Brentford:3",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:7|Brentford:4",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:8|Brentford:0",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:8|Brentford:1",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:8|Brentford:2",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:8|Brentford:3",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:9|Brentford:0",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:9|Brentford:1",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:9|Brentford:2",
-       "price": 401.0
-      },
-      {
-       "name": "Manchester City:10|Brentford:0",
-       "price": 376.0
-      },
-      {
-       "name": "Manchester City:10|Brentford:1",
-       "price": 376.0
-      },
-      {
-       "name": "Manchester City:11|Brentford:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "b8725d38e30dcd0b3f19e689a65387d9",
-  "kickoff_utc": "2026-12-06T14:00:00Z",
-  "home": "Everton",
-  "away": "Fulham",
-  "home_api": "Everton",
-  "away_api": "Fulham",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "home": 2.3,
-     "away": 2.9,
-     "draw": 3.4
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.93
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 1.83
-     }
-    ]
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "home": 2.23,
-     "away": 2.95,
-     "draw": 3.3
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.91
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 1.87
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "home": 2.35,
-     "away": 3.05,
-     "draw": 3.35
-    },
-    "totals": []
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.67
-      },
-      {
-       "name": "No",
-       "price": 2.1
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Everton or Draw",
-       "price": 1.33
-      },
-      {
-       "name": "Fulham or Draw",
-       "price": 1.53
-      },
-      {
-       "name": "Everton or Fulham",
-       "price": 1.3
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:59Z",
-     "outcomes": [
-      {
-       "name": "Everton",
-       "price": 1.6
-      },
-      {
-       "name": "Fulham",
-       "price": 2.2
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:59Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.03,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.28,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 3.45,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 1.94,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 6.5,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 12.0,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 41.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 101.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 11.0,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 3.45,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 1.28,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 1.79,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.09,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.02,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:59Z",
-     "outcomes": [
-      {
-       "name": "Everton:1|Fulham:0",
-       "price": 7.5
-      },
-      {
-       "name": "Everton:2|Fulham:0",
-       "price": 11.0
-      },
-      {
-       "name": "Everton:2|Fulham:1",
-       "price": 8.5
-      },
-      {
-       "name": "Everton:3|Fulham:0",
-       "price": 20.0
-      },
-      {
-       "name": "Everton:3|Fulham:1",
-       "price": 15.0
-      },
-      {
-       "name": "Everton:3|Fulham:2",
-       "price": 20.0
-      },
-      {
-       "name": "Everton:4|Fulham:0",
-       "price": 61.0
-      },
-      {
-       "name": "Everton:4|Fulham:1",
-       "price": 46.0
-      },
-      {
-       "name": "Everton:4|Fulham:2",
-       "price": 61.0
-      },
-      {
-       "name": "Everton:4|Fulham:3",
-       "price": 101.0
-      },
-      {
-       "name": "Everton:5|Fulham:0",
-       "price": 151.0
-      },
-      {
-       "name": "Everton:5|Fulham:1",
-       "price": 101.0
-      },
-      {
-       "name": "Everton:5|Fulham:2",
-       "price": 201.0
-      },
-      {
-       "name": "Everton:5|Fulham:3",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:5|Fulham:4",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:6|Fulham:0",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:6|Fulham:1",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:6|Fulham:2",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:6|Fulham:3",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:6|Fulham:4",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:6|Fulham:5",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:7|Fulham:0",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:7|Fulham:1",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:7|Fulham:2",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:7|Fulham:3",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:7|Fulham:4",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:8|Fulham:0",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:8|Fulham:1",
-       "price": 401.0
-      },
-      {
-       "name": "Everton:8|Fulham:2",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:8|Fulham:3",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:9|Fulham:0",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:9|Fulham:1",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:9|Fulham:2",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:10|Fulham:0",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:10|Fulham:1",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:11|Fulham:0",
-       "price": 376.0
-      },
-      {
-       "name": "Everton:0|Fulham:0",
-       "price": 10.0
-      },
-      {
-       "name": "Everton:1|Fulham:1",
-       "price": 6.0
-      },
-      {
-       "name": "Everton:2|Fulham:2",
-       "price": 11.0
-      },
-      {
-       "name": "Everton:3|Fulham:3",
-       "price": 46.0
-      },
-      {
-       "name": "Everton:4|Fulham:4",
-       "price": 301.0
-      },
-      {
-       "name": "Everton:5|Fulham:5",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:1|Everton:0",
-       "price": 9.0
-      },
-      {
-       "name": "Fulham:2|Everton:0",
-       "price": 13.0
-      },
-      {
-       "name": "Fulham:2|Everton:1",
-       "price": 9.5
-      },
-      {
-       "name": "Fulham:3|Everton:0",
-       "price": 31.0
-      },
-      {
-       "name": "Fulham:3|Everton:1",
-       "price": 20.0
-      },
-      {
-       "name": "Fulham:3|Everton:2",
-       "price": 23.0
-      },
-      {
-       "name": "Fulham:4|Everton:0",
-       "price": 91.0
-      },
-      {
-       "name": "Fulham:4|Everton:1",
-       "price": 67.0
-      },
-      {
-       "name": "Fulham:4|Everton:2",
-       "price": 91.0
-      },
-      {
-       "name": "Fulham:4|Everton:3",
-       "price": 126.0
-      },
-      {
-       "name": "Fulham:5|Everton:0",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:5|Everton:1",
-       "price": 251.0
-      },
-      {
-       "name": "Fulham:5|Everton:2",
-       "price": 326.0
-      },
-      {
-       "name": "Fulham:5|Everton:3",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:5|Everton:4",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:6|Everton:0",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:6|Everton:1",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:6|Everton:2",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:6|Everton:3",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:6|Everton:4",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:6|Everton:5",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:7|Everton:0",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:7|Everton:1",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:7|Everton:2",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:7|Everton:3",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:7|Everton:4",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:8|Everton:0",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:8|Everton:1",
-       "price": 401.0
-      },
-      {
-       "name": "Fulham:8|Everton:2",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:8|Everton:3",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:9|Everton:0",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:9|Everton:1",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:9|Everton:2",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:10|Everton:0",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:10|Everton:1",
-       "price": 376.0
-      },
-      {
-       "name": "Fulham:11|Everton:0",
-       "price": 401.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-  "kickoff_utc": "2026-12-06T14:00:00Z",
-  "home": "Newcastle",
-  "away": "Sunderland",
-  "home_api": "Newcastle United",
-  "away_api": "Sunderland",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "home": 1.77,
-     "away": 4.3,
-     "draw": 3.6
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.83
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 1.93
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "home": 1.79,
-     "away": 4.5,
-     "draw": 3.6
-    },
-    "totals": []
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "home": 1.73,
-     "away": 4.3,
-     "draw": 3.6
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.76
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.04
-     }
-    ]
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.67
-      },
-      {
-       "name": "No",
-       "price": 2.1
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Newcastle United or Draw",
-       "price": 1.17
-      },
-      {
-       "name": "Sunderland or Draw",
-       "price": 1.91
-      },
-      {
-       "name": "Newcastle United or Sunderland",
-       "price": 1.25
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:42Z",
-     "outcomes": [
-      {
-       "name": "Newcastle United",
-       "price": 1.28
-      },
-      {
-       "name": "Sunderland",
-       "price": 3.2
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:42Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.02,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.22,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 1.78,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 3.07,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 5.4,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 10.0,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 17.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 81.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 12.5,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 4.0,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 1.97,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.34,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 1.13,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.03,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:42Z",
-     "outcomes": [
-      {
-       "name": "Newcastle United:1|Sunderland:0",
-       "price": 7.0
-      },
-      {
-       "name": "Newcastle United:2|Sunderland:0",
-       "price": 8.5
-      },
-      {
-       "name": "Newcastle United:2|Sunderland:1",
-       "price": 7.5
-      },
-      {
-       "name": "Newcastle United:3|Sunderland:0",
-       "price": 13.0
-      },
-      {
-       "name": "Newcastle United:3|Sunderland:1",
-       "price": 12.0
-      },
-      {
-       "name": "Newcastle United:3|Sunderland:2",
-       "price": 18.0
-      },
-      {
-       "name": "Newcastle United:4|Sunderland:0",
-       "price": 23.0
-      },
-      {
-       "name": "Newcastle United:4|Sunderland:1",
-       "price": 23.0
-      },
-      {
-       "name": "Newcastle United:4|Sunderland:2",
-       "price": 41.0
-      },
-      {
-       "name": "Newcastle United:4|Sunderland:3",
-       "price": 91.0
-      },
-      {
-       "name": "Newcastle United:5|Sunderland:0",
-       "price": 61.0
-      },
-      {
-       "name": "Newcastle United:5|Sunderland:1",
-       "price": 67.0
-      },
-      {
-       "name": "Newcastle United:5|Sunderland:2",
-       "price": 91.0
-      },
-      {
-       "name": "Newcastle United:5|Sunderland:3",
-       "price": 251.0
-      },
-      {
-       "name": "Newcastle United:5|Sunderland:4",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:6|Sunderland:0",
-       "price": 151.0
-      },
-      {
-       "name": "Newcastle United:6|Sunderland:1",
-       "price": 176.0
-      },
-      {
-       "name": "Newcastle United:6|Sunderland:2",
-       "price": 326.0
-      },
-      {
-       "name": "Newcastle United:6|Sunderland:3",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:6|Sunderland:4",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:6|Sunderland:5",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:7|Sunderland:0",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:7|Sunderland:1",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:7|Sunderland:2",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:7|Sunderland:3",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:7|Sunderland:4",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:8|Sunderland:0",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:8|Sunderland:1",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:8|Sunderland:2",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:8|Sunderland:3",
-       "price": 376.0
-      },
-      {
-       "name": "Newcastle United:9|Sunderland:0",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:9|Sunderland:1",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:9|Sunderland:2",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:10|Sunderland:0",
-       "price": 401.0
-      },
-      {
-       "name": "Newcastle United:10|Sunderland:1",
-       "price": 376.0
-      },
-      {
-       "name": "Newcastle United:11|Sunderland:0",
-       "price": 376.0
-      },
-      {
-       "name": "Newcastle United:0|Sunderland:0",
-       "price": 12.0
-      },
-      {
-       "name": "Newcastle United:1|Sunderland:1",
-       "price": 6.5
-      },
-      {
-       "name": "Newcastle United:2|Sunderland:2",
-       "price": 12.0
-      },
-      {
-       "name": "Newcastle United:3|Sunderland:3",
-       "price": 46.0
-      },
-      {
-       "name": "Newcastle United:4|Sunderland:4",
-       "price": 301.0
-      },
-      {
-       "name": "Newcastle United:5|Sunderland:5",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:1|Newcastle United:0",
-       "price": 12.0
-      },
-      {
-       "name": "Sunderland:2|Newcastle United:0",
-       "price": 20.0
-      },
-      {
-       "name": "Sunderland:2|Newcastle United:1",
-       "price": 12.0
-      },
-      {
-       "name": "Sunderland:3|Newcastle United:0",
-       "price": 51.0
-      },
-      {
-       "name": "Sunderland:3|Newcastle United:1",
-       "price": 31.0
-      },
-      {
-       "name": "Sunderland:3|Newcastle United:2",
-       "price": 31.0
-      },
-      {
-       "name": "Sunderland:4|Newcastle United:0",
-       "price": 151.0
-      },
-      {
-       "name": "Sunderland:4|Newcastle United:1",
-       "price": 91.0
-      },
-      {
-       "name": "Sunderland:4|Newcastle United:2",
-       "price": 91.0
-      },
-      {
-       "name": "Sunderland:4|Newcastle United:3",
-       "price": 151.0
-      },
-      {
-       "name": "Sunderland:5|Newcastle United:0",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:5|Newcastle United:1",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:5|Newcastle United:2",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:5|Newcastle United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:5|Newcastle United:4",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:6|Newcastle United:0",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:6|Newcastle United:1",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:6|Newcastle United:2",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:6|Newcastle United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:6|Newcastle United:4",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:6|Newcastle United:5",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:7|Newcastle United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:7|Newcastle United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:7|Newcastle United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:7|Newcastle United:3",
-       "price": 401.0
-      },
-      {
-       "name": "Sunderland:7|Newcastle United:4",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:8|Newcastle United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:8|Newcastle United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:8|Newcastle United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:8|Newcastle United:3",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:9|Newcastle United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:9|Newcastle United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:9|Newcastle United:2",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:10|Newcastle United:0",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:10|Newcastle United:1",
-       "price": 376.0
-      },
-      {
-       "name": "Sunderland:11|Newcastle United:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
-  "id": "cd691e8b28d5b604d02299341205b52c",
-  "kickoff_utc": "2026-12-06T16:30:00Z",
-  "home": "Tottenham",
-  "away": "Arsenal",
-  "home_api": "Tottenham Hotspur",
-  "away_api": "Arsenal",
-  "books": {
-   "playup": {
-    "title": "PlayUp",
-    "h2h": {
-     "away": 1.92,
-     "home": 3.85,
-     "draw": 3.4
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.85
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 1.91
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "away": 1.95,
-     "home": 4.1,
-     "draw": 3.45
-    },
-    "totals": []
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "away": 1.93,
-     "home": 3.65,
-     "draw": 3.35
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.85
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 1.93
-     }
-    ]
-   }
-  },
-  "extras": {
-   "sportsbet": {
-    "btts": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Yes",
-       "price": 1.67
-      },
-      {
-       "name": "No",
-       "price": 2.1
-      }
-     ]
-    },
-    "double_chance": {
-     "last_update": "2026-12-04T11:08:52Z",
-     "outcomes": [
-      {
-       "name": "Arsenal or Draw",
-       "price": 1.2
-      },
-      {
-       "name": "Tottenham Hotspur or Draw",
-       "price": 1.83
-      },
-      {
-       "name": "Arsenal or Tottenham Hotspur",
-       "price": 1.28
-      }
-     ]
-    },
-    "draw_no_bet": {
-     "last_update": "2026-12-04T11:08:45Z",
-     "outcomes": [
-      {
-       "name": "Arsenal",
-       "price": 1.36
-      },
-      {
-       "name": "Tottenham Hotspur",
-       "price": 2.85
-      }
-     ]
-    },
-    "alternate_totals": {
-     "last_update": "2026-12-04T11:08:45Z",
-     "outcomes": [
-      {
-       "name": "Over",
-       "price": 1.03,
-       "point": 0.5
-      },
-      {
-       "name": "Over",
-       "price": 1.25,
-       "point": 1.5
-      },
-      {
-       "name": "Over",
-       "price": 3.3,
-       "point": 3.5
-      },
-      {
-       "name": "Over",
-       "price": 1.83,
-       "point": 2.5
-      },
-      {
-       "name": "Over",
-       "price": 6.0,
-       "point": 4.5
-      },
-      {
-       "name": "Over",
-       "price": 10.0,
-       "point": 5.5
-      },
-      {
-       "name": "Over",
-       "price": 34.0,
-       "point": 6.5
-      },
-      {
-       "name": "Over",
-       "price": 81.0,
-       "point": 7.5
-      },
-      {
-       "name": "Under",
-       "price": 11.4,
-       "point": 0.5
-      },
-      {
-       "name": "Under",
-       "price": 3.7,
-       "point": 1.5
-      },
-      {
-       "name": "Under",
-       "price": 1.3,
-       "point": 3.5
-      },
-      {
-       "name": "Under",
-       "price": 1.9,
-       "point": 2.5
-      },
-      {
-       "name": "Under",
-       "price": 1.11,
-       "point": 4.5
-      },
-      {
-       "name": "Under",
-       "price": 1.03,
-       "point": 5.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 6.5
-      },
-      {
-       "name": "Under",
-       "price": 1.0,
-       "point": 7.5
-      }
-     ]
-    },
-    "correct_score": {
-     "last_update": "2026-12-04T11:08:45Z",
-     "outcomes": [
-      {
-       "name": "Tottenham Hotspur:1|Arsenal:0",
-       "price": 11.0
-      },
-      {
-       "name": "Tottenham Hotspur:2|Arsenal:0",
-       "price": 17.0
-      },
-      {
-       "name": "Tottenham Hotspur:2|Arsenal:1",
-       "price": 12.0
-      },
-      {
-       "name": "Tottenham Hotspur:3|Arsenal:0",
-       "price": 51.0
-      },
-      {
-       "name": "Tottenham Hotspur:3|Arsenal:1",
-       "price": 26.0
-      },
-      {
-       "name": "Tottenham Hotspur:3|Arsenal:2",
-       "price": 31.0
-      },
-      {
-       "name": "Tottenham Hotspur:4|Arsenal:0",
-       "price": 101.0
-      },
-      {
-       "name": "Tottenham Hotspur:4|Arsenal:1",
-       "price": 91.0
-      },
-      {
-       "name": "Tottenham Hotspur:4|Arsenal:2",
-       "price": 91.0
-      },
-      {
-       "name": "Tottenham Hotspur:4|Arsenal:3",
-       "price": 126.0
-      },
-      {
-       "name": "Tottenham Hotspur:5|Arsenal:0",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:5|Arsenal:1",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:5|Arsenal:2",
-       "price": 326.0
-      },
-      {
-       "name": "Tottenham Hotspur:5|Arsenal:3",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:5|Arsenal:4",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:6|Arsenal:0",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:6|Arsenal:1",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:6|Arsenal:2",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:6|Arsenal:3",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:6|Arsenal:4",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:6|Arsenal:5",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:7|Arsenal:0",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:7|Arsenal:1",
-       "price": 401.0
-      },
-      {
-       "name": "Tottenham Hotspur:7|Arsenal:2",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:7|Arsenal:3",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:7|Arsenal:4",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:8|Arsenal:0",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:8|Arsenal:1",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:8|Arsenal:2",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:8|Arsenal:3",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:9|Arsenal:0",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:9|Arsenal:1",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:9|Arsenal:2",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:10|Arsenal:0",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:10|Arsenal:1",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:11|Arsenal:0",
-       "price": 376.0
-      },
-      {
-       "name": "Tottenham Hotspur:0|Arsenal:0",
-       "price": 11.0
-      },
-      {
-       "name": "Tottenham Hotspur:1|Arsenal:1",
-       "price": 6.0
-      },
-      {
-       "name": "Tottenham Hotspur:2|Arsenal:2",
-       "price": 12.0
-      },
-      {
-       "name": "Tottenham Hotspur:3|Arsenal:3",
-       "price": 41.0
-      },
-      {
-       "name": "Tottenham Hotspur:4|Arsenal:4",
-       "price": 251.0
-      },
-      {
-       "name": "Tottenham Hotspur:5|Arsenal:5",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:1|Tottenham Hotspur:0",
-       "price": 7.0
-      },
-      {
-       "name": "Arsenal:2|Tottenham Hotspur:0",
-       "price": 9.5
-      },
-      {
-       "name": "Arsenal:2|Tottenham Hotspur:1",
-       "price": 7.5
-      },
-      {
-       "name": "Arsenal:3|Tottenham Hotspur:0",
-       "price": 13.0
-      },
-      {
-       "name": "Arsenal:3|Tottenham Hotspur:1",
-       "price": 13.0
-      },
-      {
-       "name": "Arsenal:3|Tottenham Hotspur:2",
-       "price": 20.0
-      },
-      {
-       "name": "Arsenal:4|Tottenham Hotspur:0",
-       "price": 31.0
-      },
-      {
-       "name": "Arsenal:4|Tottenham Hotspur:1",
-       "price": 26.0
-      },
-      {
-       "name": "Arsenal:4|Tottenham Hotspur:2",
-       "price": 46.0
-      },
-      {
-       "name": "Arsenal:4|Tottenham Hotspur:3",
-       "price": 91.0
-      },
-      {
-       "name": "Arsenal:5|Tottenham Hotspur:0",
-       "price": 91.0
-      },
-      {
-       "name": "Arsenal:5|Tottenham Hotspur:1",
-       "price": 81.0
-      },
-      {
-       "name": "Arsenal:5|Tottenham Hotspur:2",
-       "price": 126.0
-      },
-      {
-       "name": "Arsenal:5|Tottenham Hotspur:3",
-       "price": 326.0
-      },
-      {
-       "name": "Arsenal:5|Tottenham Hotspur:4",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:6|Tottenham Hotspur:0",
-       "price": 176.0
-      },
-      {
-       "name": "Arsenal:6|Tottenham Hotspur:1",
-       "price": 276.0
-      },
-      {
-       "name": "Arsenal:6|Tottenham Hotspur:2",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:6|Tottenham Hotspur:3",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:6|Tottenham Hotspur:4",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:6|Tottenham Hotspur:5",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:7|Tottenham Hotspur:0",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:7|Tottenham Hotspur:1",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:7|Tottenham Hotspur:2",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:7|Tottenham Hotspur:3",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:7|Tottenham Hotspur:4",
-       "price": 376.0
-      },
-      {
-       "name": "Arsenal:8|Tottenham Hotspur:0",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:8|Tottenham Hotspur:1",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:8|Tottenham Hotspur:2",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:8|Tottenham Hotspur:3",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:9|Tottenham Hotspur:0",
-       "price": 401.0
-      },
-      {
-       "name": "Arsenal:9|Tottenham Hotspur:1",
-       "price": 376.0
-      },
-      {
-       "name": "Arsenal:9|Tottenham Hotspur:2",
-       "price": 376.0
-      },
-      {
-       "name": "Arsenal:10|Tottenham Hotspur:0",
-       "price": 376.0
-      },
-      {
-       "name": "Arsenal:10|Tottenham Hotspur:1",
-       "price": 376.0
-      },
-      {
-       "name": "Arsenal:11|Tottenham Hotspur:0",
-       "price": 376.0
-      }
-     ]
-    }
-   }
-  }
- },
- {
   "id": "801891db3ea7475f18fd0a6454759397",
   "kickoff_utc": "2026-12-12T15:00:00Z",
   "home": "Fulham",
@@ -5090,49 +10,49 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 2.5,
-     "home": 2.5,
+     "away": 2.3,
+     "home": 2.9,
      "draw": 3.4
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.68
+      "price": 1.7
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.12
+      "price": 2.1
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 2.6,
-     "home": 2.55,
-     "draw": 3.6
+     "away": 2.3,
+     "home": 3.1,
+     "draw": 3.45
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 2.55,
-     "home": 2.45,
-     "draw": 3.5
+     "away": 2.32,
+     "home": 2.7,
+     "draw": 3.45
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.68
+      "price": 1.67
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.15
+      "price": 2.17
      }
     ]
    }
@@ -5150,28 +70,28 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 2.9,
-     "away": 2.2,
-     "draw": 3.5
+     "home": 3.35,
+     "away": 2.02,
+     "draw": 3.55
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.58
+      "price": 1.65
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.28
+      "price": 2.2
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 3.05,
-     "away": 2.2,
+     "home": 3.5,
+     "away": 2.03,
      "draw": 3.6
     },
     "totals": []
@@ -5179,20 +99,20 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 2.95,
-     "away": 2.16,
-     "draw": 3.55
+     "home": 3.2,
+     "away": 2.0,
+     "draw": 3.6
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.56
+      "price": 1.63
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.35
+      "price": 2.25
      }
     ]
    }
@@ -5210,15 +130,15 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 4.6,
-     "home": 1.63,
-     "draw": 3.85
+     "away": 4.1,
+     "home": 1.77,
+     "draw": 3.75
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.65
+      "price": 1.68
      },
      {
       "side": "under",
@@ -5230,29 +150,29 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 4.75,
-     "home": 1.68,
-     "draw": 4.1
+     "away": 4.2,
+     "home": 1.81,
+     "draw": 3.8
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 4.75,
-     "home": 1.61,
-     "draw": 3.9
+     "away": 4.1,
+     "home": 1.73,
+     "draw": 3.75
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.65
+      "price": 1.68
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.18
+      "price": 2.15
      }
     ]
    }
@@ -5270,15 +190,15 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 5.5,
-     "home": 1.45,
+     "away": 5.25,
+     "home": 1.5,
      "draw": 4.6
     },
     "totals": [
      {
       "side": "over",
       "line": 3.5,
-      "price": 2.02
+      "price": 2.05
      },
      {
       "side": "under",
@@ -5290,29 +210,29 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 5.8,
-     "home": 1.48,
-     "draw": 4.9
+     "away": 5.3,
+     "home": 1.54,
+     "draw": 4.6
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 5.4,
-     "home": 1.48,
+     "away": 5.2,
+     "home": 1.49,
      "draw": 4.5
     },
     "totals": [
      {
       "side": "over",
       "line": 3.5,
-      "price": 2.02
+      "price": 2.0
      },
      {
       "side": "under",
       "line": 3.5,
-      "price": 1.76
+      "price": 1.79
      }
     ]
    }
@@ -5331,14 +251,14 @@
     "title": "PlayUp",
     "h2h": {
      "home": 1.55,
-     "away": 5.25,
-     "draw": 4.0
+     "away": 5.5,
+     "draw": 4.1
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.72
+      "price": 1.75
      },
      {
       "side": "under",
@@ -5352,27 +272,27 @@
     "h2h": {
      "home": 1.58,
      "away": 5.5,
-     "draw": 4.25
+     "draw": 4.2
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 1.5,
-     "away": 5.5,
-     "draw": 4.2
+     "home": 1.56,
+     "away": 5.2,
+     "draw": 3.9
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.71
+      "price": 1.76
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.08
+      "price": 2.04
      }
     ]
    }
@@ -5390,20 +310,20 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 1.6,
-     "away": 4.85,
+     "home": 1.65,
+     "away": 4.75,
      "draw": 3.85
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.7
+      "price": 1.68
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.08
+      "price": 2.15
      }
     ]
    },
@@ -5419,20 +339,20 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 1.57,
-     "away": 5.0,
+     "home": 1.62,
+     "away": 4.6,
      "draw": 3.95
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.72
+      "price": 1.68
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.08
+      "price": 2.14
      }
     ]
    }
@@ -5450,49 +370,49 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 2.3,
-     "home": 3.0,
-     "draw": 3.15
+     "away": 2.4,
+     "home": 3.1,
+     "draw": 3.0
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 2.12
+      "price": 2.28
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 1.68
+      "price": 1.6
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "away": 2.35,
-     "home": 3.1,
-     "draw": 3.2
+     "away": 2.4,
+     "home": 3.15,
+     "draw": 3.15
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 2.2,
-     "home": 3.05,
-     "draw": 3.25
+     "away": 2.25,
+     "home": 3.15,
+     "draw": 3.05
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 2.07
+      "price": 2.18
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 1.73
+      "price": 1.67
      }
     ]
    }
@@ -5510,37 +430,8 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 1.88,
-     "home": 3.5,
-     "draw": 3.65
-    },
-    "totals": [
-     {
-      "side": "over",
-      "line": 2.5,
-      "price": 1.6
-     },
-     {
-      "side": "under",
-      "line": 2.5,
-      "price": 2.25
-     }
-    ]
-   },
-   "sportsbet": {
-    "title": "SportsBet",
-    "h2h": {
-     "away": 1.91,
-     "home": 3.75,
-     "draw": 3.8
-    },
-    "totals": []
-   },
-   "tabtouch": {
-    "title": "TABtouch",
-    "h2h": {
-     "away": 1.83,
-     "home": 3.7,
+     "away": 1.9,
+     "home": 3.6,
      "draw": 3.7
     },
     "totals": [
@@ -5552,7 +443,36 @@
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.3
+      "price": 2.28
+     }
+    ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 1.93,
+     "home": 3.7,
+     "draw": 3.8
+    },
+    "totals": []
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "away": 1.88,
+     "home": 3.55,
+     "draw": 3.65
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.6
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.32
      }
     ]
    }
@@ -5570,9 +490,9 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 3.0,
-     "away": 2.1,
-     "draw": 3.55
+     "home": 3.25,
+     "away": 2.02,
+     "draw": 3.65
     },
     "totals": [
      {
@@ -5583,25 +503,25 @@
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.3
+      "price": 2.35
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 3.25,
-     "away": 2.08,
-     "draw": 3.75
+     "home": 3.35,
+     "away": 2.05,
+     "draw": 3.8
     },
     "totals": []
    },
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 3.3,
-     "away": 1.94,
-     "draw": 3.7
+     "home": 3.25,
+     "away": 1.97,
+     "draw": 3.65
     },
     "totals": [
      {
@@ -5612,7 +532,7 @@
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.35
+      "price": 2.38
      }
     ]
    }
@@ -5630,28 +550,328 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 4.5,
-     "away": 1.65,
-     "draw": 3.85
+     "home": 4.35,
+     "away": 1.75,
+     "draw": 3.7
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.68
+      "price": 1.8
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.12
+      "price": 1.98
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 4.9,
-     "away": 1.66,
+     "home": 4.6,
+     "away": 1.75,
+     "draw": 3.8
+    },
+    "totals": []
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "home": 4.3,
+     "away": 1.71,
+     "draw": 3.7
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.79
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.0
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "fc73f0c76cc7c7d2a4c371486578dddd",
+  "kickoff_utc": "2026-12-19T12:30:00Z",
+  "home": "Brentford",
+  "away": "Newcastle",
+  "home_api": "Brentford",
+  "away_api": "Newcastle United",
+  "books": {
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.78,
+     "away": 4.0,
+     "draw": 4.1
+    },
+    "totals": []
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 1.75,
+     "away": 3.85,
+     "draw": 3.85
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.2
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.63
+     }
+    ]
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "home": 1.76,
+     "away": 3.75,
+     "draw": 4.0
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.16
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.67
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "f5e520d67f4c776f3b24ba967e835d4c",
+  "kickoff_utc": "2026-12-19T15:00:00Z",
+  "home": "Bournemouth",
+  "away": "Coventry",
+  "home_api": "Bournemouth",
+  "away_api": "Coventry City",
+  "books": {
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.44,
+     "away": 6.75,
+     "draw": 4.75
+    },
+    "totals": []
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 1.4,
+     "away": 6.25,
+     "draw": 4.6
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.35
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.55
+     }
+    ]
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "home": 1.4,
+     "away": 6.4,
+     "draw": 4.6
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.54
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.43
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "66284619d2539becc21eabc92bcfdc67",
+  "kickoff_utc": "2026-12-19T15:00:00Z",
+  "home": "Leeds",
+  "away": "Fulham",
+  "home_api": "Leeds United",
+  "away_api": "Fulham",
+  "books": {
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 4.0,
+     "home": 1.9,
+     "draw": 3.6
+    },
+    "totals": []
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 3.85,
+     "home": 1.85,
+     "draw": 3.5
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.95
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.8
+     }
+    ]
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "away": 3.9,
+     "home": 1.82,
+     "draw": 3.55
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.87
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.89
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "071f9e0e91b0a046d4ea64ceb0634310",
+  "kickoff_utc": "2026-12-19T15:00:00Z",
+  "home": "Man City",
+  "away": "Hull",
+  "home_api": "Manchester City",
+  "away_api": "Hull City",
+  "books": {
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 13.0,
+     "home": 1.16,
+     "draw": 8.5
+    },
+    "totals": []
+   },
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 13.0,
+     "home": 1.15,
+     "draw": 7.5
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 1.88
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.85
+     }
+    ]
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "away": 11.5,
+     "home": 1.17,
+     "draw": 7.0
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 1.93
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.83
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+  "kickoff_utc": "2026-12-19T17:30:00Z",
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "home_api": "Liverpool",
+  "away_api": "Tottenham Hotspur",
+  "books": {
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 1.72,
+     "away": 4.0,
+     "draw": 3.85
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.6
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.25
+     }
+    ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.79,
+     "away": 4.0,
      "draw": 4.1
     },
     "totals": []
@@ -5659,20 +879,320 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 4.8,
-     "away": 1.6,
-     "draw": 3.95
+     "home": 1.74,
+     "away": 3.9,
+     "draw": 3.9
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.66
+      "price": 1.61
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.18
+      "price": 2.25
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "e659a79df5633ddadf312a6330fbc67b",
+  "kickoff_utc": "2026-12-20T14:00:00Z",
+  "home": "Brighton",
+  "away": "Ipswich",
+  "home_api": "Brighton and Hove Albion",
+  "away_api": "Ipswich Town",
+  "books": {
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 1.35,
+     "away": 7.0,
+     "draw": 4.85
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.35
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.55
+     }
+    ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.36,
+     "away": 7.5,
+     "draw": 5.3
+    },
+    "totals": []
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "home": 1.36,
+     "away": 7.0,
+     "draw": 4.8
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.3
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.6
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "d77966ec6ba0c8de6c15541c939b1485",
+  "kickoff_utc": "2026-12-20T14:00:00Z",
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "home_api": "Sunderland",
+  "away_api": "Crystal Palace",
+  "books": {
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 3.2,
+     "home": 2.12,
+     "draw": 3.25
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.95
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.8
+     }
+    ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 3.5,
+     "home": 2.12,
+     "draw": 3.4
+    },
+    "totals": []
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "away": 3.45,
+     "home": 2.0,
+     "draw": 3.35
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.91
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.85
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "4f187b95a94aa710c1110225c05a7313",
+  "kickoff_utc": "2026-12-20T14:00:00Z",
+  "home": "Nott'm Forest",
+  "away": "Everton",
+  "home_api": "Nottingham Forest",
+  "away_api": "Everton",
+  "books": {
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 3.55,
+     "home": 2.0,
+     "draw": 3.25
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 2.05
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.72
+     }
+    ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 3.8,
+     "home": 2.03,
+     "draw": 3.4
+    },
+    "totals": []
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "away": 3.55,
+     "home": 1.97,
+     "draw": 3.3
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.97
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 1.79
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "62a071dd8ec7c330800083b0cec9f74c",
+  "kickoff_utc": "2026-12-20T16:30:00Z",
+  "home": "Arsenal",
+  "away": "Man United",
+  "home_api": "Arsenal",
+  "away_api": "Manchester United",
+  "books": {
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "home": 1.42,
+     "away": 6.0,
+     "draw": 4.6
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.55
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.35
+     }
+    ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.43,
+     "away": 6.5,
+     "draw": 4.9
+    },
+    "totals": []
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "home": 1.41,
+     "away": 6.25,
+     "draw": 4.6
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 2.5,
+      "price": 1.54
+     },
+     {
+      "side": "under",
+      "line": 2.5,
+      "price": 2.4
+     }
+    ]
+   }
+  },
+  "extras": {}
+ },
+ {
+  "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+  "kickoff_utc": "2026-12-21T20:00:00Z",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "home_api": "Chelsea",
+  "away_api": "Aston Villa",
+  "books": {
+   "playup": {
+    "title": "PlayUp",
+    "h2h": {
+     "away": 3.4,
+     "home": 1.91,
+     "draw": 3.7
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.35
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.55
+     }
+    ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 3.5,
+     "home": 1.96,
+     "draw": 3.8
+    },
+    "totals": []
+   },
+   "tabtouch": {
+    "title": "TABtouch",
+    "h2h": {
+     "away": 3.35,
+     "home": 1.92,
+     "draw": 3.7
+    },
+    "totals": [
+     {
+      "side": "over",
+      "line": 3.5,
+      "price": 2.23
+     },
+     {
+      "side": "under",
+      "line": 3.5,
+      "price": 1.63
      }
     ]
    }
