@@ -112,6 +112,38 @@ details.more>summary{cursor:pointer;font-weight:600;font-size:14px;padding:4px 0
 .simout b{color:var(--ink)}
 .simout table{margin-top:4px}
 
+/* FM27 / DataMB style radar + outlier callout */
+details.scout{margin-top:12px;border-top:1px solid var(--rule);padding-top:8px}
+details.scout>summary{cursor:pointer;font-weight:600;font-size:14px;padding:4px 0}
+.scout-wrap{margin-top:8px;background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:10px}
+.outlier-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:4px;background:var(--card);border:1px solid var(--rule);margin-bottom:10px;font-size:13.5px}
+.outlier-pill{display:inline-flex;align-items:center;gap:6px;font-weight:700;padding:2px 8px;border-radius:3px;border:1.5px solid var(--azzurro);color:var(--azzurro);font-size:12.5px}
+.outlier-pill.away-win{border-color:var(--rosso);color:var(--rosso)}
+.scout-grid{display:grid;gap:12px;grid-template-columns:1fr;align-items:center}
+@media (min-width:680px){.scout-grid{grid-template-columns:270px 1fr}}
+.radar-box{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.radar-svg{width:256px;height:256px;overflow:visible}
+.radar-ring{fill:none;stroke:var(--rule);stroke-width:1}
+.radar-ring.mid{stroke-dasharray:2 2;opacity:.75}
+.radar-axis{stroke:var(--rule);stroke-width:1;opacity:.85}
+.radar-axis.hi{stroke:var(--azzurro);stroke-width:1.8;opacity:.9}
+.radar-poly.home{fill:rgba(36,95,168,.22);stroke:var(--azzurro);stroke-width:2}
+.radar-poly.away{fill:rgba(185,47,39,.18);stroke:var(--rosso);stroke-width:2}
+@media (prefers-color-scheme:dark){
+  .radar-poly.home{fill:rgba(120,173,240,.24);stroke:var(--azzurro)}
+  .radar-poly.away{fill:rgba(240,118,109,.2);stroke:var(--rosso)}
+}
+.radar-dot.home{fill:var(--azzurro)}
+.radar-dot.away{fill:var(--rosso)}
+.radar-lbl{font:600 10.5px var(--body);fill:var(--ink2);text-anchor:middle;dominant-baseline:central}
+.radar-lbl.hi{fill:var(--ink);font-weight:700}
+.radar-leg{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px;font-size:12px;color:var(--ink2)}
+.radar-leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.pct-table th,.pct-table td{padding:5px 6px;font-size:12.5px}
+.pct-table tr.hi-row th,.pct-table tr.hi-row td{background:var(--amber-bg);font-weight:700}
+.pct-val-h{color:var(--azzurro);font-weight:700}
+.pct-val-a{color:var(--rosso);font-weight:700}
+
 /* controls */
 .btn{border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:4px;font-weight:600;cursor:pointer}
 .btn.alt{background:transparent;color:var(--ink)}
@@ -431,6 +463,138 @@ const E = (function () {
     return { lh, la, known: !!(th && ta) };
   }
 
+  // ---------- FM27 / DataMB 7-axis team profiles & outlier detection ----------
+  const RADAR_AXES = [
+    { key: 'goals', label: 'Goals' },
+    { key: 'attacking', label: 'Attacking' },
+    { key: 'possession', label: 'Possession' },
+    { key: 'counters', label: 'Counters' },
+    { key: 'defending', label: 'Defending' },
+    { key: 'physicality', label: 'Physicality' },
+    { key: 'pressing', label: 'Pressing' }
+  ];
+
+  function percentileRank(sortedArr, val) {
+    const n = sortedArr.length;
+    if (!n) return 50;
+    if (n === 1) return 50;
+    let below = 0, equal = 0;
+    for (let i = 0; i < n; i++) {
+      if (sortedArr[i] < val - 1e-9) below++;
+      else if (Math.abs(sortedArr[i] - val) <= 1e-9) equal++;
+    }
+    const rank = (below + 0.5 * Math.max(equal - 1, 0)) / (n - 1);
+    return Math.round(clamp(rank * 100, 1, 99.9) * 10) / 10;
+  }
+
+  function buildProfiles(rows, model, teams) {
+    const cutoff = (model && model.asOf ? model.asOf : Date.now()) - 365 * DAY;
+    const stats = {};
+    const ensure = t => stats[t] || (stats[t] = {
+      n: 0, w: 0, gf: 0, ga: 0, sf: 0, sa: 0, stf: 0, sta: 0,
+      wGf: 0, wGa: 0, wSf: 0, wSa: 0, wStf: 0, wSta: 0
+    });
+    const hl = Math.max((model && model.opt && model.opt.halfLife) || 300, 1) * DAY;
+    const asOf = (model && model.asOf) || Date.now();
+
+    for (const r of rows) {
+      if (r.date < cutoff) continue;
+      const w = Math.pow(0.5, Math.max(0, asOf - r.date) / hl);
+      const h = ensure(r.home), a = ensure(r.away);
+      h.n++; a.n++; h.w += w; a.w += w;
+      h.gf += r.hg; h.ga += r.ag; a.gf += r.ag; a.ga += r.hg;
+      h.wGf += w * r.hg; h.wGa += w * r.ag; a.wGf += w * r.ag; a.wGa += w * r.hg;
+      if (r.hs != null && r.as != null) {
+        h.sf += r.hs; h.sa += r.as; a.sf += r.as; a.sa += r.hs;
+        h.wSf += w * r.hs; h.wSa += w * r.as; a.wSf += w * r.as; a.wSa += w * r.hs;
+      }
+      if (r.hst != null && r.ast != null) {
+        h.stf += r.hst; h.sta += r.ast; a.stf += r.ast; a.sta += r.hst;
+        h.wStf += w * r.hst; h.wSta += w * r.ast; a.wStf += w * r.ast; a.wSta += w * r.hst;
+      }
+    }
+
+    const pool = Array.from(new Set((teams || []).concat(Object.keys(stats))));
+    const rawByTeam = {};
+    for (const t of pool) {
+      const s = stats[t] || { n: 0, w: 0, gf: 0, ga: 0, sf: 0, sa: 0, stf: 0, sta: 0, wGf: 0, wGa: 0, wSf: 0, wSa: 0, wStf: 0, wSta: 0 };
+      const tm = (model && model.teams && model.teams[t]) || { att: 0, def: 0 };
+      const gp = Math.max(s.n, 1);
+      const wp = Math.max(s.w, 0.25);
+      const goalsPg = s.wGf / wp;
+      const attVol = s.sf > 0 ? (s.wSf / wp) + 1.4 * (s.wStf / wp) : (goalsPg * 4.5 + Math.max(tm.att, -1) * 3);
+      const totShots = s.sf + s.sa;
+      const possShare = totShots > 0 ? (s.sf / totShots) : clamp(0.5 + (tm.att + tm.def) * 0.12, 0.25, 0.75);
+      const conv = s.sf > 0 ? (s.gf / s.sf) : (goalsPg / 12);
+      const directness = conv * 100 + (s.sf > 0 ? (s.stf / s.sf) * 25 : 8);
+      const defScore = (s.wGa > 0 ? 1 / (s.wGa / wp + 0.35) : 1.5) + Math.max(tm.def, -1) * 0.6;
+      const physScore = (s.gf + s.ga) / gp * 0.5 + Math.abs(tm.att - tm.def) * 0.35 + (s.stf / gp) * 0.15;
+      const pressScore = s.sa > 0 ? (1 / (s.wSa / wp + 4)) * 22 + (s.sta > 0 ? (1 / (s.wSta / wp + 1.2)) * 6 : 2) : (1.2 + Math.max(tm.def, -1) * 0.5);
+
+      rawByTeam[t] = {
+        goals: goalsPg * 0.7 + Math.exp((model ? model.mu : 0.25) + tm.att) * 0.3,
+        attacking: attVol,
+        possession: possShare,
+        counters: directness,
+        defending: defScore,
+        physicality: physScore,
+        pressing: pressScore
+      };
+    }
+
+    const sortedByAxis = {};
+    for (const ax of RADAR_AXES) {
+      sortedByAxis[ax.key] = pool.map(t => rawByTeam[t][ax.key]).sort((a, b) => a - b);
+    }
+
+    const profiles = {};
+    for (const t of pool) {
+      profiles[t] = {};
+      for (const ax of RADAR_AXES) {
+        profiles[t][ax.key] = percentileRank(sortedByAxis[ax.key], rawByTeam[t][ax.key]);
+      }
+    }
+    return profiles;
+  }
+
+  function comparePair(profiles, home, away) {
+    const hp = profiles[home] || {}, ap = profiles[away] || {};
+    const rows = RADAR_AXES.map(ax => {
+      const h = hp[ax.key] != null ? hp[ax.key] : 50;
+      const a = ap[ax.key] != null ? ap[ax.key] : 50;
+      return { key: ax.key, label: ax.label, home: h, away: a, diff: h - a, absDiff: Math.abs(h - a) };
+    });
+
+    // Outlier = axis where one team leads sharply (or where an underdog bucks its overall deficit)
+    let outlier = rows[0], bestScore = -Infinity;
+    const hMean = rows.reduce((t, r) => t + r.home, 0) / rows.length;
+    const aMean = rows.reduce((t, r) => t + r.away, 0) / rows.length;
+
+    for (const r of rows) {
+      let score = r.absDiff;
+      // Reward an underdog (lower overall profile) that spikes above its own average on an axis (e.g. Torino on Counters)
+      if (r.away > r.home && aMean + 6 < hMean && r.away >= aMean + 10) score += 14;
+      if (r.home > r.away && hMean + 6 < aMean && r.home >= hMean + 10) score += 14;
+      if (score > bestScore) { bestScore = score; outlier = r; }
+    }
+
+    const leader = outlier.diff >= 0 ? 'home' : 'away';
+    const leaderName = leader === 'home' ? home : away;
+    const leaderVal = leader === 'home' ? outlier.home : outlier.away;
+    const trailVal = leader === 'home' ? outlier.away : outlier.home;
+    const gap = Math.abs(outlier.diff).toFixed(1);
+
+    let note = leaderName + ' hold a +' + gap + ' pt outlier edge on ' + outlier.label + ' (' + leaderVal.toFixed(1) + ' vs ' + trailVal.toFixed(1) + ').';
+    if (leader === 'away' && aMean + 8 < hMean) {
+      note = away + ' trail overall (' + aMean.toFixed(0) + ' avg vs ' + hMean.toFixed(0) + '), but spike on ' + outlier.label + ' (' + awayValStr(outlier.away) + ' vs ' + home + ' ' + outlier.home.toFixed(1) + ')—worth watching if ' + home + ' push high.';
+    } else if (leader === 'home' && hMean + 8 < aMean) {
+      note = home + ' trail overall (' + hMean.toFixed(0) + ' avg vs ' + aMean.toFixed(0) + '), but stand out on ' + outlier.label + ' (' + home + ' ' + outlier.home.toFixed(1) + ' vs ' + away + ' ' + outlier.away.toFixed(1) + ').';
+    }
+
+    return { rows, outlier, leader, note };
+  }
+  const awayValStr = v => Number(v).toFixed(1);
+
   // ---------- Sportsbet prices -> bettable legs ----------
   function buildLegs(game) {
     const legs = [], gid = game.id;
@@ -655,7 +819,7 @@ const E = (function () {
     for (const m of results) {
       const h = row(m.home), a = row(m.away);
       h.p++; a.p++; h.gf += m.hg; h.ga += m.ag; a.gf += m.ag; a.ga += m.hg;
-      if (m.hg > m.ag) { h.w++; a.l++; h.pts += 3; } else if (m.hg < m.ag) { a.w++; h.l++; a.pts += 3; } else { h.d++; a.d++; h.pts++; a.pts++; }
+      if (m.hg > m.ag) { h.w++; a.l++; h.pts += 3; } else if (m.hg < m.ag) { a.w++; h.l++; a.pts += 3; } else { h.d++; a.d++; h.pts++; h.pts++; }
     }
     (extra || []).forEach(row);
     return t;
@@ -850,7 +1014,7 @@ const E = (function () {
     return { matches, bands: bands.map(b => ({ lo: b.lo, hi: b.hi, n: b.n, winRate: b.n ? b.won / b.n : 0, pricedFor: b.n ? b.priced / b.n : 0, roi: b.n ? (b.ret - b.n) / b.n : 0 })) };
   }
 
-  return { priceBands, VALUE_MIN, VALUE_MAX, FAIR_K, fairProbs, over25, G, CELLS, tokens, nameScore, resolveOne, resolveTwo, scoreGrid, mask, dot, prepRows, fitShots, fit, lambdas,
+  return { RADAR_AXES, buildProfiles, comparePair, priceBands, VALUE_MIN, VALUE_MAX, FAIR_K, fairProbs, over25, G, CELLS, tokens, nameScore, resolveOne, resolveTwo, scoreGrid, mask, dot, prepRows, fitShots, fit, lambdas,
     buildLegs, annotate, analyseGame, evalSlip, suggestSlip, eligibleLegs, rng32, cdfOf, pick, simGame, summariseSim, moe,
     simSlip, simYears, currentTable, seasonSetup, seasonRun, seasonSummary, backtest, paperTrade, calibration, impliedLambdas };
 })();
@@ -922,7 +1086,7 @@ const E = (function () {
   async function loadLeague(l) {
     const [results, odds] = await Promise.all([getJson(l.id, 'results'), getJson(l.id, 'odds')]);
     const history = await getJson(l.id, 'history').catch(() => null), meta = await getJson(l.id, 'meta').catch(() => null);
-    return { id: l.id, name: l.name, raw: { results, odds, history, meta }, rows: [], model: null, unpriced: 0 };
+    return { id: l.id, name: l.name, raw: { results, odds, history, meta }, rows: [], model: null, profiles: {}, unpriced: 0 };
   }
   async function boot() {
     const list = await getJson('', 'leagues').catch(() => null);
@@ -937,6 +1101,10 @@ const E = (function () {
     if (lg.raw.history) Object.keys(lg.raw.history).forEach(k => sets.push({ season: k, matches: lg.raw.history[k] }));
     lg.rows = E.prepRows(sets);
     lg.model = E.fit(lg.rows, fitOpts(false, lg));
+    const tset = new Set();
+    (lg.raw.results || []).forEach(m => { tset.add(m.home); tset.add(m.away); });
+    (lg.raw.odds || []).forEach(g => { tset.add(g.home); tset.add(g.away); });
+    lg.profiles = E.buildProfiles(lg.rows, lg.model, Array.from(tset));
   }
   function start() {
     $('#status').innerHTML = '';
@@ -975,7 +1143,11 @@ const E = (function () {
   const unpricedVisible = () => S.on.reduce((t, id) => t + (S.lg[id] ? S.lg[id].unpriced : 0), 0);
   const onRows = () => S.on.reduce((r, id) => r.concat(S.lg[id].rows), []);
   function refit() {
-    S.order.forEach(id => { const lg = S.lg[id]; lg.model = E.fit(lg.rows, fitOpts(true, lg)); });
+    S.order.forEach(id => {
+      const lg = S.lg[id];
+      lg.model = E.fit(lg.rows, fitOpts(true, lg));
+      lg.profiles = E.buildProfiles(lg.rows, lg.model, Object.keys(lg.profiles || {}));
+    });
     analyseAll(); updateSlipUI(false); renderFresh();
   }
   function renderChips() {
@@ -1037,6 +1209,84 @@ const E = (function () {
     if (S.tab === 'multi') renderMulti();
   }
 
+  // ---------- FM27 / DataMB radar renderer per game card ----------
+  function radarSvg(cmp, home, away) {
+    const cx = 128, cy = 128, maxR = 86, lblR = 110, n = cmp.rows.length;
+    const angle = idx => (-Math.PI / 2) + (2 * Math.PI * idx) / n;
+    const pt = (idx, r) => {
+      const a = angle(idx);
+      return [cx + Math.cos(a) * r, cy + Math.sin(a) * r];
+    };
+    const polyPts = side => cmp.rows.map((r, i) => {
+      const val = Math.max(8, Math.min(100, r[side])) / 100;
+      const [x, y] = pt(i, val * maxR);
+      return x.toFixed(1) + ',' + y.toFixed(1);
+    }).join(' ');
+
+    const rings = [0.25, 0.5, 0.75, 1].map((f, idx) =>
+      '<circle class="radar-ring' + (idx === 1 || idx === 2 ? ' mid' : '') + '" cx="' + cx + '" cy="' + cy + '" r="' + (f * maxR).toFixed(1) + '"></circle>'
+    ).join('');
+
+    const axes = cmp.rows.map((r, i) => {
+      const [x2, y2] = pt(i, maxR);
+      const [lx, ly] = pt(i, lblR);
+      const isHi = r.key === cmp.outlier.key;
+      return '<line class="radar-axis' + (isHi ? ' hi' : '') + '" x1="' + cx + '" y1="' + cy + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '"></line>' +
+        '<text class="radar-lbl' + (isHi ? ' hi' : '') + '" x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) + '">' + esc(r.label) + '</text>';
+    }).join('');
+
+    const dots = side => cmp.rows.map((r, i) => {
+      const val = Math.max(8, Math.min(100, r[side])) / 100;
+      const [x, y] = pt(i, val * maxR);
+      return '<circle class="radar-dot ' + side + '" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + (r.key === cmp.outlier.key ? '4.5' : '3') + '"></circle>';
+    }).join('');
+
+    return '<div class="radar-box">' +
+      '<svg class="radar-svg" viewBox="0 0 256 256" role="img" aria-label="FM27 team comparison radar for ' + esc(home) + ' vs ' + esc(away) + '">' +
+        rings + axes +
+        '<polygon class="radar-poly home" points="' + polyPts('home') + '"></polygon>' +
+        '<polygon class="radar-poly away" points="' + polyPts('away') + '"></polygon>' +
+        dots('home') + dots('away') +
+      '</svg>' +
+      '<div class="radar-leg">' +
+        '<span><i style="background:var(--azzurro)"></i>' + esc(home) + '</span>' +
+        '<span><i style="background:var(--rosso)"></i>' + esc(away) + '</span>' +
+      '</div></div>';
+  }
+
+  function radarSection(an) {
+    const lg = S.lg[an.league];
+    if (!lg || !lg.profiles) return '';
+    const g = an.game;
+    const cmp = E.comparePair(lg.profiles, g.home, g.away);
+    const out = cmp.outlier;
+    const pillCls = 'outlier-pill' + (cmp.leader === 'away' ? ' away-win' : '');
+    const tableRows = cmp.rows.map(r => {
+      const isHi = r.key === out.key;
+      const diffTxt = (r.diff >= 0 ? '+' : MINUS) + Math.abs(r.diff).toFixed(1);
+      return '<tr class="' + (isHi ? 'hi-row' : '') + '">' +
+        '<td>' + esc(r.label) + (isHi ? ' \u2605' : '') + '</td>' +
+        '<td class="pct-val-h">' + r.home.toFixed(1) + '</td>' +
+        '<td class="pct-val-a">' + r.away.toFixed(1) + '</td>' +
+        '<td>' + diffTxt + '</td></tr>';
+    }).join('');
+
+    return '<details class="scout"><summary>FM27 profile &amp; outlier: <b>' + esc(out.label) + '</b> (' + (cmp.leader === 'home' ? esc(g.home) : esc(g.away)) + ')</summary>' +
+      '<div class="scout-wrap">' +
+        '<div class="outlier-strip">' +
+          '<span class="' + pillCls + '">Outlier: ' + esc(out.label) + '</span>' +
+          '<span>' + esc(cmp.note) + '</span>' +
+        '</div>' +
+        '<div class="scout-grid">' +
+          radarSvg(cmp, g.home, g.away) +
+          '<div class="scroll"><table class="pct-table"><thead><tr><th>Axis</th><th>' + esc(g.home) + '</th><th>' + esc(g.away) + '</th><th>H\u2212A</th></tr></thead><tbody>' +
+            tableRows +
+          '</tbody></table></div>' +
+        '</div>' +
+        '<p class="small" style="margin-top:8px">League percentiles (0\u2013100) derived from recent match &amp; shot/goal output. Starred row marks the sharpest stylistic outlier for this fixture.</p>' +
+      '</div></details>';
+  }
+
   // ---------- games ----------
   function tile(l, label) {
     const on = S.slip.indexOf(l.key) >= 0, ec = edgeCls(l.edge);
@@ -1075,6 +1325,7 @@ const E = (function () {
       '<div class="badges">' + badges + '</div>' + bars(an) +
       '<p class="xg">Expected goals <b>' + an.lam.lh.toFixed(2) + '</b> to <b>' + an.lam.la.toFixed(2) + '</b></p>';
     html += glance(an);
+    html += radarSection(an);
     const h2h = by('h2h');
     if (h2h.length) html += '<div class="grp"><h4>Match result</h4><div class="tiles">' + h2h.map(l => tile(l)).join('') + '</div></div>';
     const goals = [];
@@ -1424,7 +1675,7 @@ const E = (function () {
     }
     if (raw.results && raw.odds) {
       const info = LEAGUES.find(l => l.id === lid) || { id: lid, name: lid };
-      S.lg[lid] = { id: lid, name: info.name, raw, rows: [], model: null, unpriced: 0 };
+      S.lg[lid] = { id: lid, name: info.name, raw, rows: [], model: null, profiles: {}, unpriced: 0 };
       if (S.order.indexOf(lid) < 0) S.order.push(lid);
       start();
     }
