@@ -53,3 +53,8 @@ Look at the league's `data/<league>/meta.json` first. `needs_attention` should b
 Actions tab, pick the workflow, press Run workflow. Fetch football data has a box for the extra markets (leave it ticked if you're about to bet) and a "Leagues to fetch" choice. A scheduled run always fetches every enabled league.
 
 The page should be at https://kilrcola.github.io/MULTILAB/ and Settings > Pages shows the real address.
+
+Updated to add comparison charts per game:
+7-Axis League Percentiles (Goals, Attacking, Possession, Counters, Defending, Physicality, Pressing): Computed per league from your match rows (hg/ag, hs/as, hst/ast) and fitted ratings.
+Outlier Callout & Highlighting: Each game card flags the single axis with the sharpest divergence—including underdog counter/transition spikes (like Torino's relative lift on Counters against a dominant side)—highlights that axis in the percentile table, and emphasizes its spoke on the radar chart. 
+Inline SVG Radar + Table: Pairs the 7-axis spider chart with a side-by-side home vs. away percentile table and net difference column right inside the game card.
