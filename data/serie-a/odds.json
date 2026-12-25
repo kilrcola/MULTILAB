@@ -31,16 +31,16 @@
     "title": "SportsBet",
     "h2h": {
      "home": 2.8,
-     "away": 2.75,
-     "draw": 2.95
+     "away": 2.85,
+     "draw": 2.9
     },
     "totals": []
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 2.65,
-     "away": 2.65,
+     "home": 2.6,
+     "away": 2.7,
      "draw": 2.9
     },
     "totals": [
@@ -70,49 +70,49 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 3.0,
-     "away": 2.12,
+     "home": 3.15,
+     "away": 2.08,
      "draw": 3.45
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.67
+      "price": 1.66
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.15
+      "price": 2.18
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 3.05,
-     "away": 2.2,
-     "draw": 3.6
+     "home": 3.5,
+     "away": 2.03,
+     "draw": 3.7
     },
     "totals": []
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 2.9,
-     "away": 2.12,
-     "draw": 3.55
+     "home": 3.3,
+     "away": 1.93,
+     "draw": 3.6
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.63
+      "price": 1.55
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.15
+      "price": 2.3
      }
     ]
    }
@@ -143,7 +143,7 @@
      {
       "side": "under",
       "line": 2.5,
-      "price": 1.83
+      "price": 1.82
      }
     ]
    },
@@ -151,17 +151,17 @@
     "title": "SportsBet",
     "h2h": {
      "home": 2.25,
-     "away": 3.15,
-     "draw": 3.35
+     "away": 3.2,
+     "draw": 3.3
     },
     "totals": []
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 2.2,
-     "away": 3.0,
-     "draw": 3.2
+     "home": 2.15,
+     "away": 3.15,
+     "draw": 3.15
     },
     "totals": [
      {
@@ -190,49 +190,49 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 1.36,
+     "home": 1.35,
      "away": 6.25,
-     "draw": 5.2
+     "draw": 5.3
     },
     "totals": [
      {
       "side": "over",
       "line": 3.5,
-      "price": 1.66
+      "price": 1.56
      },
      {
       "side": "under",
       "line": 3.5,
-      "price": 2.18
+      "price": 2.35
      }
     ]
    },
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 1.35,
-     "away": 6.75,
-     "draw": 6.0
+     "home": 1.47,
+     "away": 5.7,
+     "draw": 5.3
     },
     "totals": []
    },
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 1.33,
-     "away": 6.25,
+     "home": 1.36,
+     "away": 5.75,
      "draw": 5.25
     },
     "totals": [
      {
       "side": "over",
       "line": 4.5,
-      "price": 2.2
+      "price": 2.25
      },
      {
       "side": "under",
       "line": 4.5,
-      "price": 1.6
+      "price": 1.58
      }
     ]
    }
@@ -252,18 +252,18 @@
     "h2h": {
      "away": 1.65,
      "home": 4.7,
-     "draw": 3.75
+     "draw": 3.7
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.73
+      "price": 1.74
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.07
+      "price": 2.05
      }
     ]
    },
@@ -279,9 +279,9 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "away": 1.7,
+     "away": 1.68,
      "home": 4.3,
-     "draw": 3.6
+     "draw": 3.65
     },
     "totals": [
      {
@@ -330,9 +330,9 @@
    "sportsbet": {
     "title": "SportsBet",
     "h2h": {
-     "home": 1.2,
-     "away": 11.0,
-     "draw": 7.75
+     "home": 1.22,
+     "away": 10.0,
+     "draw": 7.25
     },
     "totals": []
    },
@@ -352,7 +352,7 @@
      {
       "side": "under",
       "line": 3.5,
-      "price": 1.91
+      "price": 1.92
      }
     ]
    }
@@ -370,8 +370,8 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 2.12,
-     "home": 3.0,
+     "away": 2.07,
+     "home": 3.1,
      "draw": 3.5
     },
     "totals": [
@@ -459,9 +459,9 @@
    "playup": {
     "title": "PlayUp",
     "h2h": {
-     "home": 1.25,
+     "home": 1.22,
      "away": 9.0,
-     "draw": 5.5
+     "draw": 5.75
     },
     "totals": [
      {
@@ -626,6 +626,15 @@
       "price": 1.56
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 1.54,
+     "home": 5.5,
+     "draw": 4.5
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -657,6 +666,15 @@
       "price": 1.74
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 2.3,
+     "away": 3.15,
+     "draw": 3.3
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -672,22 +690,31 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "home": 1.83,
-     "away": 3.85,
-     "draw": 3.55
+     "home": 1.76,
+     "away": 4.1,
+     "draw": 3.65
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.77
+      "price": 1.74
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.0
+      "price": 2.04
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.78,
+     "away": 4.2,
+     "draw": 4.0
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -719,6 +746,15 @@
       "price": 1.88
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 1.48,
+     "away": 6.5,
+     "draw": 4.5
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -750,6 +786,15 @@
       "price": 1.56
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 2.75,
+     "home": 2.3,
+     "draw": 3.8
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -781,6 +826,15 @@
       "price": 1.74
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 2.02,
+     "away": 3.8,
+     "draw": 3.4
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -812,6 +866,15 @@
       "price": 1.7
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 3.25,
+     "away": 2.08,
+     "draw": 3.8
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -827,22 +890,31 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 1.97,
-     "home": 3.25,
-     "draw": 3.6
+     "away": 2.2,
+     "home": 2.85,
+     "draw": 3.5
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.57
+      "price": 1.6
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.33
+      "price": 2.28
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 2.3,
+     "home": 2.85,
+     "draw": 3.75
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -874,6 +946,15 @@
       "price": 1.89
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "home": 2.25,
+     "away": 3.1,
+     "draw": 3.45
+    },
+    "totals": []
    }
   },
   "extras": {}
@@ -889,22 +970,31 @@
    "tabtouch": {
     "title": "TABtouch",
     "h2h": {
-     "away": 6.5,
-     "home": 1.43,
-     "draw": 4.25
+     "away": 6.75,
+     "home": 1.42,
+     "draw": 4.3
     },
     "totals": [
      {
       "side": "over",
       "line": 2.5,
-      "price": 1.73
+      "price": 1.75
      },
      {
       "side": "under",
       "line": 2.5,
-      "price": 2.07
+      "price": 2.04
      }
     ]
+   },
+   "sportsbet": {
+    "title": "SportsBet",
+    "h2h": {
+     "away": 7.5,
+     "home": 1.39,
+     "draw": 5.0
+    },
+    "totals": []
    }
   },
   "extras": {}
